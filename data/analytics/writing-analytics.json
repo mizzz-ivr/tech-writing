@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-02",
   "overview": {
     "tracked_articles": 9,
     "published_articles": 8,
@@ -12,8 +12,8 @@
     "pipeline_only_coverage_gaps": 3,
     "freshness_needs_initial_verification": 5,
     "backlog_items": 48,
-    "github_untracked_evidence": 353,
-    "github_untracked_themes": 166
+    "github_untracked_evidence": 336,
+    "github_untracked_themes": 147
   },
   "pipeline": {
     "draft": 1,
@@ -22,10 +22,10 @@
     "archived": 0
   },
   "trend_readiness": {
-    "snapshot_count": 96,
+    "snapshot_count": 97,
     "first_snapshot_at": "2026-08-27",
-    "last_snapshot_at": "2026-11-30",
-    "observed_span_days": 95,
+    "last_snapshot_at": "2026-12-02",
+    "observed_span_days": 97,
     "windows": {
       "7": true,
       "30": true,
@@ -33,11 +33,11 @@
     }
   },
   "freshness": {
-    "as_of": "2026-11-30",
+    "as_of": "2026-12-02",
     "published_articles": 8,
     "verified_articles": 3,
     "needs_initial_verification": 5,
-    "oldest_verification_age_days": 94,
+    "oldest_verification_age_days": 96,
     "articles": [
       {
         "slug": "repository-is-source-of-truth",
@@ -90,7 +90,7 @@
         "path": "articles/published/profile-signal-github-action/article.md",
         "status": "verified",
         "verified_at": "2026-08-28",
-        "days_since_verified": 94,
+        "days_since_verified": 96,
         "source_ref_count": 0
       },
       {
@@ -99,7 +99,7 @@
         "path": "articles/published/260831-selfhosted-graviton-runner/article.md",
         "status": "verified",
         "verified_at": "2026-09-04",
-        "days_since_verified": 87,
+        "days_since_verified": 89,
         "source_ref_count": 2
       },
       {
@@ -108,7 +108,7 @@
         "path": "articles/published/260831-runner-scale-to-zero-design/article.md",
         "status": "verified",
         "verified_at": "2026-09-15",
-        "days_since_verified": 76,
+        "days_since_verified": 78,
         "source_ref_count": 3
       }
     ]
@@ -120,7 +120,7 @@
           "value": "個人開発",
           "published_count": 4,
           "last_published_at": "2026-09-08",
-          "days_since_last": 83,
+          "days_since_last": 85,
           "windows": {
             "30": false,
             "90": true,
@@ -131,7 +131,7 @@
           "value": "ci",
           "published_count": 3,
           "last_published_at": "2026-09-15",
-          "days_since_last": 76,
+          "days_since_last": 78,
           "windows": {
             "30": false,
             "90": true,
@@ -142,7 +142,7 @@
           "value": "GitHub",
           "published_count": 3,
           "last_published_at": "2026-08-28",
-          "days_since_last": 94,
+          "days_since_last": 96,
           "windows": {
             "30": false,
             "90": false,
@@ -153,7 +153,7 @@
           "value": "GitHubActions",
           "published_count": 3,
           "last_published_at": "2026-08-28",
-          "days_since_last": 94,
+          "days_since_last": 96,
           "windows": {
             "30": false,
             "90": false,
@@ -164,7 +164,7 @@
           "value": "Python",
           "published_count": 3,
           "last_published_at": "2026-08-28",
-          "days_since_last": 94,
+          "days_since_last": 96,
           "windows": {
             "30": false,
             "90": false,
@@ -175,7 +175,7 @@
           "value": "aws",
           "published_count": 2,
           "last_published_at": "2026-09-15",
-          "days_since_last": 76,
+          "days_since_last": 78,
           "windows": {
             "30": false,
             "90": true,
@@ -186,7 +186,7 @@
           "value": "github",
           "published_count": 2,
           "last_published_at": "2026-09-08",
-          "days_since_last": 83,
+          "days_since_last": 85,
           "windows": {
             "30": false,
             "90": true,
@@ -197,7 +197,7 @@
           "value": "github-actions",
           "published_count": 2,
           "last_published_at": "2026-09-15",
-          "days_since_last": 76,
+          "days_since_last": 78,
           "windows": {
             "30": false,
             "90": true,
@@ -208,7 +208,7 @@
           "value": "GitHubAPI",
           "published_count": 2,
           "last_published_at": "2026-08-27",
-          "days_since_last": 95,
+          "days_since_last": 97,
           "windows": {
             "30": false,
             "90": false,
@@ -219,7 +219,7 @@
           "value": "individual-development",
           "published_count": 2,
           "last_published_at": "2026-09-04",
-          "days_since_last": 87,
+          "days_since_last": 89,
           "windows": {
             "30": false,
             "90": true,
@@ -230,7 +230,7 @@
           "value": "self-hosted-runner",
           "published_count": 2,
           "last_published_at": "2026-09-15",
-          "days_since_last": 76,
+          "days_since_last": 78,
           "windows": {
             "30": false,
             "90": true,
@@ -241,7 +241,7 @@
           "value": "生成ai",
           "published_count": 2,
           "last_published_at": "2026-09-08",
-          "days_since_last": 83,
+          "days_since_last": 85,
           "windows": {
             "30": false,
             "90": true,
@@ -252,7 +252,7 @@
           "value": "ai-development",
           "published_count": 1,
           "last_published_at": "2026-08-24",
-          "days_since_last": 98,
+          "days_since_last": 100,
           "windows": {
             "30": false,
             "90": false,
@@ -263,7 +263,7 @@
           "value": "architecture",
           "published_count": 1,
           "last_published_at": "2026-08-27",
-          "days_since_last": 95,
+          "days_since_last": 97,
           "windows": {
             "30": false,
             "90": false,
@@ -274,7 +274,7 @@
           "value": "githubactions",
           "published_count": 1,
           "last_published_at": "2026-09-08",
-          "days_since_last": 83,
+          "days_since_last": 85,
           "windows": {
             "30": false,
             "90": true,
@@ -285,7 +285,7 @@
           "value": "openai",
           "published_count": 1,
           "last_published_at": "2026-08-27",
-          "days_since_last": 95,
+          "days_since_last": 97,
           "windows": {
             "30": false,
             "90": false,
@@ -296,7 +296,7 @@
           "value": "OSS",
           "published_count": 1,
           "last_published_at": "2026-08-28",
-          "days_since_last": 94,
+          "days_since_last": 96,
           "windows": {
             "30": false,
             "90": false,
@@ -307,7 +307,7 @@
           "value": "security",
           "published_count": 1,
           "last_published_at": "2026-08-27",
-          "days_since_last": 95,
+          "days_since_last": 97,
           "windows": {
             "30": false,
             "90": false,
@@ -318,7 +318,7 @@
           "value": "terraform",
           "published_count": 1,
           "last_published_at": "2026-09-15",
-          "days_since_last": 76,
+          "days_since_last": 78,
           "windows": {
             "30": false,
             "90": true,
@@ -329,7 +329,7 @@
           "value": "typescript",
           "published_count": 1,
           "last_published_at": "2026-08-27",
-          "days_since_last": 95,
+          "days_since_last": 97,
           "windows": {
             "30": false,
             "90": false,
@@ -349,7 +349,7 @@
           "value": "devops",
           "published_count": 5,
           "last_published_at": "2026-09-15",
-          "days_since_last": 76,
+          "days_since_last": 78,
           "windows": {
             "30": false,
             "90": true,
@@ -360,7 +360,7 @@
           "value": "developer-productivity",
           "published_count": 4,
           "last_published_at": "2026-08-28",
-          "days_since_last": 94,
+          "days_since_last": 96,
           "windows": {
             "30": false,
             "90": false,
@@ -371,7 +371,7 @@
           "value": "ai",
           "published_count": 2,
           "last_published_at": "2026-08-27",
-          "days_since_last": 95,
+          "days_since_last": 97,
           "windows": {
             "30": false,
             "90": false,
@@ -382,7 +382,7 @@
           "value": "infra",
           "published_count": 2,
           "last_published_at": "2026-09-15",
-          "days_since_last": 76,
+          "days_since_last": 78,
           "windows": {
             "30": false,
             "90": true,
@@ -399,7 +399,7 @@
           "value": "Python",
           "published_count": 3,
           "last_published_at": "2026-08-28",
-          "days_since_last": 94,
+          "days_since_last": 96,
           "windows": {
             "30": false,
             "90": false,
@@ -410,7 +410,7 @@
           "value": "TypeScript",
           "published_count": 1,
           "last_published_at": "2026-08-27",
-          "days_since_last": 95,
+          "days_since_last": 97,
           "windows": {
             "30": false,
             "90": false,
@@ -427,7 +427,7 @@
           "value": "GitHub Actions",
           "published_count": 6,
           "last_published_at": "2026-09-15",
-          "days_since_last": 76,
+          "days_since_last": 78,
           "windows": {
             "30": false,
             "90": true,
@@ -438,7 +438,7 @@
           "value": "AWS EC2",
           "published_count": 2,
           "last_published_at": "2026-09-15",
-          "days_since_last": 76,
+          "days_since_last": 78,
           "windows": {
             "30": false,
             "90": true,
@@ -449,7 +449,7 @@
           "value": "GitHub API",
           "published_count": 2,
           "last_published_at": "2026-08-27",
-          "days_since_last": 95,
+          "days_since_last": 97,
           "windows": {
             "30": false,
             "90": false,
@@ -460,7 +460,7 @@
           "value": "Terraform",
           "published_count": 2,
           "last_published_at": "2026-09-15",
-          "days_since_last": 76,
+          "days_since_last": 78,
           "windows": {
             "30": false,
             "90": true,
@@ -471,7 +471,7 @@
           "value": "Amazon Linux 2023",
           "published_count": 1,
           "last_published_at": "2026-09-04",
-          "days_since_last": 87,
+          "days_since_last": 89,
           "windows": {
             "30": false,
             "90": true,
@@ -482,7 +482,7 @@
           "value": "AWS Graviton",
           "published_count": 1,
           "last_published_at": "2026-09-04",
-          "days_since_last": 87,
+          "days_since_last": 89,
           "windows": {
             "30": false,
             "90": true,
@@ -493,7 +493,7 @@
           "value": "AWS Lambda",
           "published_count": 1,
           "last_published_at": "2026-09-15",
-          "days_since_last": 76,
+          "days_since_last": 78,
           "windows": {
             "30": false,
             "90": true,
@@ -504,7 +504,7 @@
           "value": "GitHub",
           "published_count": 1,
           "last_published_at": "2026-08-24",
-          "days_since_last": 98,
+          "days_since_last": 100,
           "windows": {
             "30": false,
             "90": false,
@@ -515,7 +515,7 @@
           "value": "GitHub Events API",
           "published_count": 1,
           "last_published_at": "2026-08-27",
-          "days_since_last": 95,
+          "days_since_last": 97,
           "windows": {
             "30": false,
             "90": false,
@@ -526,7 +526,7 @@
           "value": "GitHub Issues",
           "published_count": 1,
           "last_published_at": "2026-08-24",
-          "days_since_last": 98,
+          "days_since_last": 100,
           "windows": {
             "30": false,
             "90": false,
@@ -537,7 +537,7 @@
           "value": "GitHub Pull Requests",
           "published_count": 1,
           "last_published_at": "2026-08-24",
-          "days_since_last": 98,
+          "days_since_last": 100,
           "windows": {
             "30": false,
             "90": false,
@@ -548,7 +548,7 @@
           "value": "GitHub Releases",
           "published_count": 1,
           "last_published_at": "2026-08-28",
-          "days_since_last": 94,
+          "days_since_last": 96,
           "windows": {
             "30": false,
             "90": false,
@@ -559,7 +559,7 @@
           "value": "GitHub Search API",
           "published_count": 1,
           "last_published_at": "2026-08-26",
-          "days_since_last": 96,
+          "days_since_last": 98,
           "windows": {
             "30": false,
             "90": false,
@@ -570,7 +570,7 @@
           "value": "github-aws-runners",
           "published_count": 1,
           "last_published_at": "2026-09-15",
-          "days_since_last": 76,
+          "days_since_last": 78,
           "windows": {
             "30": false,
             "90": true,
@@ -581,7 +581,7 @@
           "value": "OpenAI API",
           "published_count": 1,
           "last_published_at": "2026-08-27",
-          "days_since_last": 95,
+          "days_since_last": 97,
           "windows": {
             "30": false,
             "90": false,
@@ -598,7 +598,7 @@
           "value": "architecture",
           "published_count": 4,
           "last_published_at": "2026-09-15",
-          "days_since_last": 76,
+          "days_since_last": 78,
           "windows": {
             "30": false,
             "90": true,
@@ -609,7 +609,7 @@
           "value": "automation",
           "published_count": 4,
           "last_published_at": "2026-09-04",
-          "days_since_last": 87,
+          "days_since_last": 89,
           "windows": {
             "30": false,
             "90": true,
@@ -620,7 +620,7 @@
           "value": "infrastructure",
           "published_count": 2,
           "last_published_at": "2026-09-15",
-          "days_since_last": 76,
+          "days_since_last": 78,
           "windows": {
             "30": false,
             "90": true,
@@ -631,7 +631,7 @@
           "value": "ai-assisted-development",
           "published_count": 1,
           "last_published_at": "2026-08-24",
-          "days_since_last": 98,
+          "days_since_last": 100,
           "windows": {
             "30": false,
             "90": false,
@@ -642,7 +642,7 @@
           "value": "ci",
           "published_count": 1,
           "last_published_at": "2026-09-04",
-          "days_since_last": 87,
+          "days_since_last": 89,
           "windows": {
             "30": false,
             "90": true,
@@ -653,7 +653,7 @@
           "value": "ci-cd",
           "published_count": 1,
           "last_published_at": "2026-08-26",
-          "days_since_last": 96,
+          "days_since_last": 98,
           "windows": {
             "30": false,
             "90": false,
@@ -664,7 +664,7 @@
           "value": "cost-optimization",
           "published_count": 1,
           "last_published_at": "2026-09-15",
-          "days_since_last": 76,
+          "days_since_last": 78,
           "windows": {
             "30": false,
             "90": true,
@@ -675,7 +675,7 @@
           "value": "development-process",
           "published_count": 1,
           "last_published_at": "2026-08-24",
-          "days_since_last": 98,
+          "days_since_last": 100,
           "windows": {
             "30": false,
             "90": false,
@@ -686,7 +686,7 @@
           "value": "oss",
           "published_count": 1,
           "last_published_at": "2026-08-28",
-          "days_since_last": 94,
+          "days_since_last": 96,
           "windows": {
             "30": false,
             "90": false,
@@ -711,7 +711,7 @@
         "likes": 1,
         "stocks": 3,
         "comments": 0,
-        "page_views": 2370
+        "page_views": 2391
       }
     },
     "observations": [
@@ -742,7 +742,7 @@
           "likes": 0,
           "stocks": 0,
           "comments": 0,
-          "page_views": 367
+          "page_views": 372
         }
       },
       {
@@ -753,7 +753,7 @@
           "likes": 0,
           "stocks": 0,
           "comments": 0,
-          "page_views": 369
+          "page_views": 371
         }
       },
       {
@@ -764,7 +764,7 @@
           "likes": 0,
           "stocks": 2,
           "comments": 0,
-          "page_views": 351
+          "page_views": 355
         }
       },
       {
@@ -775,7 +775,7 @@
           "likes": 0,
           "stocks": 0,
           "comments": 0,
-          "page_views": 314
+          "page_views": 317
         }
       },
       {
@@ -786,7 +786,7 @@
           "likes": 1,
           "stocks": 1,
           "comments": 0,
-          "page_views": 446
+          "page_views": 450
         }
       },
       {
@@ -797,7 +797,7 @@
           "likes": 0,
           "stocks": 0,
           "comments": 0,
-          "page_views": 523
+          "page_views": 526
         }
       }
     ],
@@ -813,10 +813,10 @@
         "communication"
       ],
       "coverage_gaps": [
-        "domains:developer-productivity (94d since last post)",
-        "technologies:GitHub (98d since last post)"
+        "domains:developer-productivity (96d since last post)",
+        "technologies:GitHub (100d since last post)"
       ],
-      "oldest_gap_age_days": 98,
+      "oldest_gap_age_days": 100,
       "source_evidence_recorded": true,
       "source_repository_count": 1,
       "related_positive_reaction_articles": 2,
@@ -1177,7 +1177,7 @@
     }
   ],
   "github_writing_funnel": {
-    "as_of": "2026-11-29",
+    "as_of": "2026-12-02",
     "snapshot_available": true,
     "monitored_repositories": [
       "ivRooom/Herta",
@@ -1186,8 +1186,8 @@
       "mizzz-ivr/ivmz-home",
       "mizzz-ivr/mizzz-ivr"
     ],
-    "evidence_count": 353,
-    "untracked_count": 353,
+    "evidence_count": 336,
+    "untracked_count": 336,
     "tracked_count": 0,
     "candidates": [
       {
@@ -1217,10 +1217,22 @@
       {
         "repository": "ivRooom/Herta",
         "kind": "pull_request",
-        "source_id": "#1090",
-        "title": "feat(bot): /game progress にゼンレスゾーンゼロの画像カードを追加する (#1089)",
-        "url": "https://github.com/ivRooom/Herta/pull/1090",
-        "occurred_at": "2026-11-29T02:05:46Z",
+        "source_id": "#1115",
+        "title": "feat(bot): /game progress カードのヘッダーに Discord アバターを表示する (#1114)",
+        "url": "https://github.com/ivRooom/Herta/pull/1115",
+        "occurred_at": "2026-12-01T14:04:40Z",
+        "tracking_status": "untracked",
+        "matched_source": null,
+        "matched_title": null,
+        "title_similarity": 0.267
+      },
+      {
+        "repository": "ivRooom/Herta",
+        "kind": "pull_request",
+        "source_id": "#1113",
+        "title": "feat: Discordプロフィールを契約v10のmemberProfilesで供給する (#1111)",
+        "url": "https://github.com/ivRooom/Herta/pull/1113",
+        "occurred_at": "2026-11-30T17:58:11Z",
         "tracking_status": "untracked",
         "matched_source": null,
         "matched_title": null,
@@ -1229,110 +1241,98 @@
       {
         "repository": "ivRooom/Herta",
         "kind": "pull_request",
-        "source_id": "#1087",
-        "title": "feat(community): チャンネル内ランキングと週間首位の供給を追加する (契約 v7、S10)",
-        "url": "https://github.com/ivRooom/Herta/pull/1087",
-        "occurred_at": "2026-11-29T00:56:28Z",
+        "source_id": "#1109",
+        "title": "feat(studio): コミュニティ統計 read API に契約 v9（overview activity の onlineRanking）を追加する (#1107)",
+        "url": "https://github.com/ivRooom/Herta/pull/1109",
+        "occurred_at": "2026-11-30T05:09:04Z",
         "tracking_status": "untracked",
         "matched_source": null,
         "matched_title": null,
-        "title_similarity": 0.148
+        "title_similarity": 0.248
       },
       {
         "repository": "ivRooom/Herta",
         "kind": "pull_request",
-        "source_id": "#1088",
-        "title": "feat(worker,db): erasure 承認ポーリングと削除実行 (#750 T3)",
-        "url": "https://github.com/ivRooom/Herta/pull/1088",
-        "occurred_at": "2026-11-28T18:29:27Z",
+        "source_id": "#1108",
+        "title": "fix(studio): チャンネル名を messageTargets から解決する (#1106)",
+        "url": "https://github.com/ivRooom/Herta/pull/1108",
+        "occurred_at": "2026-11-30T04:42:14Z",
         "tracking_status": "untracked",
         "matched_source": null,
         "matched_title": null,
-        "title_similarity": 0.169
+        "title_similarity": 0.222
       },
       {
         "repository": "ivRooom/Herta",
         "kind": "pull_request",
-        "source_id": "#1086",
-        "title": "feat(valorant): ポータル操作系と操作主体の記録を追加する (S6-H2, #1050)",
-        "url": "https://github.com/ivRooom/Herta/pull/1086",
-        "occurred_at": "2026-11-28T17:50:30Z",
+        "source_id": "#1105",
+        "title": "feat(bot): /game progress 原神カードにエンドコンテンツ帯（幻想シアター／幽境の激戦）を追加する (#1104)",
+        "url": "https://github.com/ivRooom/Herta/pull/1105",
+        "occurred_at": "2026-11-30T03:21:20Z",
         "tracking_status": "untracked",
         "matched_source": null,
         "matched_title": null,
-        "title_similarity": 0.143
+        "title_similarity": 0.222
       },
       {
         "repository": "ivRooom/Herta",
         "kind": "pull_request",
-        "source_id": "#1083",
-        "title": "feat(valorant): ポータル向け内部 API 基盤と読み取り・統計を追加する (S6-H1) (#1050)",
-        "url": "https://github.com/ivRooom/Herta/pull/1083",
-        "occurred_at": "2026-11-28T15:11:05Z",
+        "source_id": "#1101",
+        "title": "feat(valorant): ポータル API の本番配線を追加する (S6-G0, #1050)",
+        "url": "https://github.com/ivRooom/Herta/pull/1101",
+        "occurred_at": "2026-11-29T13:53:17Z",
         "tracking_status": "untracked",
         "matched_source": null,
         "matched_title": null,
-        "title_similarity": 0.185
+        "title_similarity": 0.213
       },
       {
         "repository": "ivRooom/Herta",
         "kind": "pull_request",
-        "source_id": "#1080",
-        "title": "feat(bot): /game progress（崩壊：スターレイル）を画像カード化する (#1079)",
-        "url": "https://github.com/ivRooom/Herta/pull/1080",
-        "occurred_at": "2026-11-28T11:58:36Z",
+        "source_id": "#1100",
+        "title": "fix(community): 空期間の overview で insights が null になる問題の恒常対応（totals の SUM に COALESCE）",
+        "url": "https://github.com/ivRooom/Herta/pull/1100",
+        "occurred_at": "2026-11-29T12:27:37Z",
         "tracking_status": "untracked",
         "matched_source": null,
         "matched_title": null,
-        "title_similarity": 0.24
+        "title_similarity": 0.236
       },
       {
         "repository": "ivRooom/Herta",
         "kind": "pull_request",
-        "source_id": "#1084",
-        "title": "feat(studio): コミュニティ統計 read API に契約 v6 (リーダーボード: ゲーム数・活動日数・伸び) を追加する (#1081)",
-        "url": "https://github.com/ivRooom/Herta/pull/1084",
-        "occurred_at": "2026-11-28T11:26:42Z",
+        "source_id": "#1093",
+        "title": "feat(bot): /game progress の原神エンドゲームに幻想シアター／幽境の激戦の kind を先行対応する (#1092)",
+        "url": "https://github.com/ivRooom/Herta/pull/1093",
+        "occurred_at": "2026-11-29T11:49:50Z",
         "tracking_status": "untracked",
         "matched_source": null,
         "matched_title": null,
-        "title_similarity": 0.22
+        "title_similarity": 0.238
       },
       {
         "repository": "ivRooom/Herta",
         "kind": "pull_request",
-        "source_id": "#1077",
-        "title": "feat(tickets): 起票時に受理メッセージ (一次受け) をスレッドへ投稿する (#1076)",
-        "url": "https://github.com/ivRooom/Herta/pull/1077",
-        "occurred_at": "2026-11-28T07:43:01Z",
+        "source_id": "#1098",
+        "title": "feat(studio): コミュニティ統計 read API に契約 v8（ゲーム iconUrl）を追加する (#1095)",
+        "url": "https://github.com/ivRooom/Herta/pull/1098",
+        "occurred_at": "2026-11-29T10:18:10Z",
         "tracking_status": "untracked",
         "matched_source": null,
         "matched_title": null,
-        "title_similarity": 0.179
+        "title_similarity": 0.212
       },
       {
         "repository": "ivRooom/Herta",
         "kind": "pull_request",
-        "source_id": "#1074",
-        "title": "feat(worker): チケット Web 起票の Discord スレッド作成 (thread_create) を poller に追加する (#1072)",
-        "url": "https://github.com/ivRooom/Herta/pull/1074",
-        "occurred_at": "2026-11-28T07:19:53Z",
+        "source_id": "#1097",
+        "title": "feat(studio): コミュニティ統計のゲーム同一性を自己修復化する (#1094)",
+        "url": "https://github.com/ivRooom/Herta/pull/1097",
+        "occurred_at": "2026-11-29T09:58:58Z",
         "tracking_status": "untracked",
         "matched_source": null,
         "matched_title": null,
-        "title_similarity": 0.295
-      },
-      {
-        "repository": "ivRooom/Herta",
-        "kind": "pull_request",
-        "source_id": "#1075",
-        "title": "feat(studio): guild roles 窓口に Bot 最高位ロールの position を含める (#1030)",
-        "url": "https://github.com/ivRooom/Herta/pull/1075",
-        "occurred_at": "2026-11-28T06:40:08Z",
-        "tracking_status": "untracked",
-        "matched_source": null,
-        "matched_title": null,
-        "title_similarity": 0.329
+        "title_similarity": 0.17
       }
     ],
     "untracked_candidates": [
@@ -1363,10 +1363,22 @@
       {
         "repository": "ivRooom/Herta",
         "kind": "pull_request",
-        "source_id": "#1090",
-        "title": "feat(bot): /game progress にゼンレスゾーンゼロの画像カードを追加する (#1089)",
-        "url": "https://github.com/ivRooom/Herta/pull/1090",
-        "occurred_at": "2026-11-29T02:05:46Z",
+        "source_id": "#1115",
+        "title": "feat(bot): /game progress カードのヘッダーに Discord アバターを表示する (#1114)",
+        "url": "https://github.com/ivRooom/Herta/pull/1115",
+        "occurred_at": "2026-12-01T14:04:40Z",
+        "tracking_status": "untracked",
+        "matched_source": null,
+        "matched_title": null,
+        "title_similarity": 0.267
+      },
+      {
+        "repository": "ivRooom/Herta",
+        "kind": "pull_request",
+        "source_id": "#1113",
+        "title": "feat: Discordプロフィールを契約v10のmemberProfilesで供給する (#1111)",
+        "url": "https://github.com/ivRooom/Herta/pull/1113",
+        "occurred_at": "2026-11-30T17:58:11Z",
         "tracking_status": "untracked",
         "matched_source": null,
         "matched_title": null,
@@ -1375,114 +1387,102 @@
       {
         "repository": "ivRooom/Herta",
         "kind": "pull_request",
-        "source_id": "#1087",
-        "title": "feat(community): チャンネル内ランキングと週間首位の供給を追加する (契約 v7、S10)",
-        "url": "https://github.com/ivRooom/Herta/pull/1087",
-        "occurred_at": "2026-11-29T00:56:28Z",
+        "source_id": "#1109",
+        "title": "feat(studio): コミュニティ統計 read API に契約 v9（overview activity の onlineRanking）を追加する (#1107)",
+        "url": "https://github.com/ivRooom/Herta/pull/1109",
+        "occurred_at": "2026-11-30T05:09:04Z",
         "tracking_status": "untracked",
         "matched_source": null,
         "matched_title": null,
-        "title_similarity": 0.148
+        "title_similarity": 0.248
       },
       {
         "repository": "ivRooom/Herta",
         "kind": "pull_request",
-        "source_id": "#1088",
-        "title": "feat(worker,db): erasure 承認ポーリングと削除実行 (#750 T3)",
-        "url": "https://github.com/ivRooom/Herta/pull/1088",
-        "occurred_at": "2026-11-28T18:29:27Z",
+        "source_id": "#1108",
+        "title": "fix(studio): チャンネル名を messageTargets から解決する (#1106)",
+        "url": "https://github.com/ivRooom/Herta/pull/1108",
+        "occurred_at": "2026-11-30T04:42:14Z",
         "tracking_status": "untracked",
         "matched_source": null,
         "matched_title": null,
-        "title_similarity": 0.169
+        "title_similarity": 0.222
       },
       {
         "repository": "ivRooom/Herta",
         "kind": "pull_request",
-        "source_id": "#1086",
-        "title": "feat(valorant): ポータル操作系と操作主体の記録を追加する (S6-H2, #1050)",
-        "url": "https://github.com/ivRooom/Herta/pull/1086",
-        "occurred_at": "2026-11-28T17:50:30Z",
+        "source_id": "#1105",
+        "title": "feat(bot): /game progress 原神カードにエンドコンテンツ帯（幻想シアター／幽境の激戦）を追加する (#1104)",
+        "url": "https://github.com/ivRooom/Herta/pull/1105",
+        "occurred_at": "2026-11-30T03:21:20Z",
         "tracking_status": "untracked",
         "matched_source": null,
         "matched_title": null,
-        "title_similarity": 0.143
+        "title_similarity": 0.222
       },
       {
         "repository": "ivRooom/Herta",
         "kind": "pull_request",
-        "source_id": "#1083",
-        "title": "feat(valorant): ポータル向け内部 API 基盤と読み取り・統計を追加する (S6-H1) (#1050)",
-        "url": "https://github.com/ivRooom/Herta/pull/1083",
-        "occurred_at": "2026-11-28T15:11:05Z",
+        "source_id": "#1101",
+        "title": "feat(valorant): ポータル API の本番配線を追加する (S6-G0, #1050)",
+        "url": "https://github.com/ivRooom/Herta/pull/1101",
+        "occurred_at": "2026-11-29T13:53:17Z",
         "tracking_status": "untracked",
         "matched_source": null,
         "matched_title": null,
-        "title_similarity": 0.185
+        "title_similarity": 0.213
       },
       {
         "repository": "ivRooom/Herta",
         "kind": "pull_request",
-        "source_id": "#1080",
-        "title": "feat(bot): /game progress（崩壊：スターレイル）を画像カード化する (#1079)",
-        "url": "https://github.com/ivRooom/Herta/pull/1080",
-        "occurred_at": "2026-11-28T11:58:36Z",
+        "source_id": "#1100",
+        "title": "fix(community): 空期間の overview で insights が null になる問題の恒常対応（totals の SUM に COALESCE）",
+        "url": "https://github.com/ivRooom/Herta/pull/1100",
+        "occurred_at": "2026-11-29T12:27:37Z",
         "tracking_status": "untracked",
         "matched_source": null,
         "matched_title": null,
-        "title_similarity": 0.24
+        "title_similarity": 0.236
       },
       {
         "repository": "ivRooom/Herta",
         "kind": "pull_request",
-        "source_id": "#1084",
-        "title": "feat(studio): コミュニティ統計 read API に契約 v6 (リーダーボード: ゲーム数・活動日数・伸び) を追加する (#1081)",
-        "url": "https://github.com/ivRooom/Herta/pull/1084",
-        "occurred_at": "2026-11-28T11:26:42Z",
+        "source_id": "#1093",
+        "title": "feat(bot): /game progress の原神エンドゲームに幻想シアター／幽境の激戦の kind を先行対応する (#1092)",
+        "url": "https://github.com/ivRooom/Herta/pull/1093",
+        "occurred_at": "2026-11-29T11:49:50Z",
         "tracking_status": "untracked",
         "matched_source": null,
         "matched_title": null,
-        "title_similarity": 0.22
+        "title_similarity": 0.238
       },
       {
         "repository": "ivRooom/Herta",
         "kind": "pull_request",
-        "source_id": "#1077",
-        "title": "feat(tickets): 起票時に受理メッセージ (一次受け) をスレッドへ投稿する (#1076)",
-        "url": "https://github.com/ivRooom/Herta/pull/1077",
-        "occurred_at": "2026-11-28T07:43:01Z",
+        "source_id": "#1098",
+        "title": "feat(studio): コミュニティ統計 read API に契約 v8（ゲーム iconUrl）を追加する (#1095)",
+        "url": "https://github.com/ivRooom/Herta/pull/1098",
+        "occurred_at": "2026-11-29T10:18:10Z",
         "tracking_status": "untracked",
         "matched_source": null,
         "matched_title": null,
-        "title_similarity": 0.179
+        "title_similarity": 0.212
       },
       {
         "repository": "ivRooom/Herta",
         "kind": "pull_request",
-        "source_id": "#1074",
-        "title": "feat(worker): チケット Web 起票の Discord スレッド作成 (thread_create) を poller に追加する (#1072)",
-        "url": "https://github.com/ivRooom/Herta/pull/1074",
-        "occurred_at": "2026-11-28T07:19:53Z",
+        "source_id": "#1097",
+        "title": "feat(studio): コミュニティ統計のゲーム同一性を自己修復化する (#1094)",
+        "url": "https://github.com/ivRooom/Herta/pull/1097",
+        "occurred_at": "2026-11-29T09:58:58Z",
         "tracking_status": "untracked",
         "matched_source": null,
         "matched_title": null,
-        "title_similarity": 0.295
-      },
-      {
-        "repository": "ivRooom/Herta",
-        "kind": "pull_request",
-        "source_id": "#1075",
-        "title": "feat(studio): guild roles 窓口に Bot 最高位ロールの position を含める (#1030)",
-        "url": "https://github.com/ivRooom/Herta/pull/1075",
-        "occurred_at": "2026-11-28T06:40:08Z",
-        "tracking_status": "untracked",
-        "matched_source": null,
-        "matched_title": null,
-        "title_similarity": 0.329
+        "title_similarity": 0.17
       }
     ],
-    "untracked_theme_count": 166,
-    "compression_ratio": 2.13,
+    "untracked_theme_count": 147,
+    "compression_ratio": 2.29,
     "theme_groups": [
       {
         "repository": "ivRooom/Herta",
@@ -1545,42 +1545,84 @@
         "grouping": "explicit_scope",
         "scope": "bot",
         "label": "bot",
-        "event_count": 51,
-        "latest_at": "2026-11-29T02:05:46Z",
+        "event_count": 54,
+        "latest_at": "2026-12-01T14:04:40Z",
         "kinds": [
           "pull_request"
         ],
         "representative": {
           "kind": "pull_request",
-          "source_id": "#1090",
-          "title": "feat(bot): /game progress にゼンレスゾーンゼロの画像カードを追加する (#1089)",
-          "url": "https://github.com/ivRooom/Herta/pull/1090",
-          "occurred_at": "2026-11-29T02:05:46Z"
+          "source_id": "#1115",
+          "title": "feat(bot): /game progress カードのヘッダーに Discord アバターを表示する (#1114)",
+          "url": "https://github.com/ivRooom/Herta/pull/1115",
+          "occurred_at": "2026-12-01T14:04:40Z"
         },
         "evidence": [
           {
             "kind": "pull_request",
-            "source_id": "#1090",
-            "title": "feat(bot): /game progress にゼンレスゾーンゼロの画像カードを追加する (#1089)",
-            "url": "https://github.com/ivRooom/Herta/pull/1090",
-            "occurred_at": "2026-11-29T02:05:46Z"
+            "source_id": "#1115",
+            "title": "feat(bot): /game progress カードのヘッダーに Discord アバターを表示する (#1114)",
+            "url": "https://github.com/ivRooom/Herta/pull/1115",
+            "occurred_at": "2026-12-01T14:04:40Z"
           },
           {
             "kind": "pull_request",
-            "source_id": "#1080",
-            "title": "feat(bot): /game progress（崩壊：スターレイル）を画像カード化する (#1079)",
-            "url": "https://github.com/ivRooom/Herta/pull/1080",
-            "occurred_at": "2026-11-28T11:58:36Z"
+            "source_id": "#1105",
+            "title": "feat(bot): /game progress 原神カードにエンドコンテンツ帯（幻想シアター／幽境の激戦）を追加する (#1104)",
+            "url": "https://github.com/ivRooom/Herta/pull/1105",
+            "occurred_at": "2026-11-30T03:21:20Z"
           },
           {
             "kind": "pull_request",
-            "source_id": "#1070",
-            "title": "feat(bot): 誕生日手動配信の単発実行と内部APIを追加する (#1062 MD-1)",
-            "url": "https://github.com/ivRooom/Herta/pull/1070",
-            "occurred_at": "2026-11-27T18:00:30Z"
+            "source_id": "#1093",
+            "title": "feat(bot): /game progress の原神エンドゲームに幻想シアター／幽境の激戦の kind を先行対応する (#1092)",
+            "url": "https://github.com/ivRooom/Herta/pull/1093",
+            "occurred_at": "2026-11-29T11:49:50Z"
           }
         ],
         "identity": "bot"
+      },
+      {
+        "repository": "ivRooom/Herta",
+        "grouping": "explicit_scope",
+        "scope": "studio",
+        "label": "studio",
+        "event_count": 28,
+        "latest_at": "2026-11-30T05:09:04Z",
+        "kinds": [
+          "pull_request"
+        ],
+        "representative": {
+          "kind": "pull_request",
+          "source_id": "#1109",
+          "title": "feat(studio): コミュニティ統計 read API に契約 v9（overview activity の onlineRanking）を追加する (#1107)",
+          "url": "https://github.com/ivRooom/Herta/pull/1109",
+          "occurred_at": "2026-11-30T05:09:04Z"
+        },
+        "evidence": [
+          {
+            "kind": "pull_request",
+            "source_id": "#1109",
+            "title": "feat(studio): コミュニティ統計 read API に契約 v9（overview activity の onlineRanking）を追加する (#1107)",
+            "url": "https://github.com/ivRooom/Herta/pull/1109",
+            "occurred_at": "2026-11-30T05:09:04Z"
+          },
+          {
+            "kind": "pull_request",
+            "source_id": "#1108",
+            "title": "fix(studio): チャンネル名を messageTargets から解決する (#1106)",
+            "url": "https://github.com/ivRooom/Herta/pull/1108",
+            "occurred_at": "2026-11-30T04:42:14Z"
+          },
+          {
+            "kind": "pull_request",
+            "source_id": "#1098",
+            "title": "feat(studio): コミュニティ統計 read API に契約 v8（ゲーム iconUrl）を追加する (#1095)",
+            "url": "https://github.com/ivRooom/Herta/pull/1098",
+            "occurred_at": "2026-11-29T10:18:10Z"
+          }
+        ],
+        "identity": "studio"
       },
       {
         "repository": "ivRooom/Herta",
@@ -1627,63 +1669,28 @@
       {
         "repository": "ivRooom/Herta",
         "grouping": "explicit_scope",
-        "scope": "studio",
-        "label": "studio",
-        "event_count": 24,
-        "latest_at": "2026-11-28T11:26:42Z",
-        "kinds": [
-          "pull_request"
-        ],
-        "representative": {
-          "kind": "pull_request",
-          "source_id": "#1084",
-          "title": "feat(studio): コミュニティ統計 read API に契約 v6 (リーダーボード: ゲーム数・活動日数・伸び) を追加する (#1081)",
-          "url": "https://github.com/ivRooom/Herta/pull/1084",
-          "occurred_at": "2026-11-28T11:26:42Z"
-        },
-        "evidence": [
-          {
-            "kind": "pull_request",
-            "source_id": "#1084",
-            "title": "feat(studio): コミュニティ統計 read API に契約 v6 (リーダーボード: ゲーム数・活動日数・伸び) を追加する (#1081)",
-            "url": "https://github.com/ivRooom/Herta/pull/1084",
-            "occurred_at": "2026-11-28T11:26:42Z"
-          },
-          {
-            "kind": "pull_request",
-            "source_id": "#1075",
-            "title": "feat(studio): guild roles 窓口に Bot 最高位ロールの position を含める (#1030)",
-            "url": "https://github.com/ivRooom/Herta/pull/1075",
-            "occurred_at": "2026-11-28T06:40:08Z"
-          },
-          {
-            "kind": "pull_request",
-            "source_id": "#1071",
-            "title": "feat(studio): 誕生日手動配信の署名付き窓口を追加する (#1062 MD-2)",
-            "url": "https://github.com/ivRooom/Herta/pull/1071",
-            "occurred_at": "2026-11-27T18:23:19Z"
-          }
-        ],
-        "identity": "studio"
-      },
-      {
-        "repository": "ivRooom/Herta",
-        "grouping": "explicit_scope",
         "scope": "valorant",
         "label": "valorant",
-        "event_count": 23,
-        "latest_at": "2026-11-28T17:50:30Z",
+        "event_count": 24,
+        "latest_at": "2026-11-29T13:53:17Z",
         "kinds": [
           "pull_request"
         ],
         "representative": {
           "kind": "pull_request",
-          "source_id": "#1086",
-          "title": "feat(valorant): ポータル操作系と操作主体の記録を追加する (S6-H2, #1050)",
-          "url": "https://github.com/ivRooom/Herta/pull/1086",
-          "occurred_at": "2026-11-28T17:50:30Z"
+          "source_id": "#1101",
+          "title": "feat(valorant): ポータル API の本番配線を追加する (S6-G0, #1050)",
+          "url": "https://github.com/ivRooom/Herta/pull/1101",
+          "occurred_at": "2026-11-29T13:53:17Z"
         },
         "evidence": [
+          {
+            "kind": "pull_request",
+            "source_id": "#1101",
+            "title": "feat(valorant): ポータル API の本番配線を追加する (S6-G0, #1050)",
+            "url": "https://github.com/ivRooom/Herta/pull/1101",
+            "occurred_at": "2026-11-29T13:53:17Z"
+          },
           {
             "kind": "pull_request",
             "source_id": "#1086",
@@ -1697,13 +1704,6 @@
             "title": "feat(valorant): ポータル向け内部 API 基盤と読み取り・統計を追加する (S6-H1) (#1050)",
             "url": "https://github.com/ivRooom/Herta/pull/1083",
             "occurred_at": "2026-11-28T15:11:05Z"
-          },
-          {
-            "kind": "pull_request",
-            "source_id": "#1067",
-            "title": "feat(valorant): 人狼モード (werewolf) を /valorant へ追加する (#1049)",
-            "url": "https://github.com/ivRooom/Herta/pull/1067",
-            "occurred_at": "2026-11-27T13:54:14Z"
           }
         ],
         "identity": "valorant"
@@ -1921,44 +1921,44 @@
       {
         "repository": "ivRooom/Herta",
         "grouping": "explicit_scope",
-        "scope": "mbti",
-        "label": "mbti",
-        "event_count": 5,
-        "latest_at": "2026-10-15T18:29:18Z",
+        "scope": "community",
+        "label": "community",
+        "event_count": 4,
+        "latest_at": "2026-11-29T12:27:37Z",
         "kinds": [
           "pull_request"
         ],
         "representative": {
           "kind": "pull_request",
-          "source_id": "#484",
-          "title": "feat(mbti): 可愛いちびHertaのタイプ別画像へ差し替え",
-          "url": "https://github.com/ivRooom/Herta/pull/484",
-          "occurred_at": "2026-10-15T18:29:18Z"
+          "source_id": "#1100",
+          "title": "fix(community): 空期間の overview で insights が null になる問題の恒常対応（totals の SUM に COALESCE）",
+          "url": "https://github.com/ivRooom/Herta/pull/1100",
+          "occurred_at": "2026-11-29T12:27:37Z"
         },
         "evidence": [
           {
             "kind": "pull_request",
-            "source_id": "#484",
-            "title": "feat(mbti): 可愛いちびHertaのタイプ別画像へ差し替え",
-            "url": "https://github.com/ivRooom/Herta/pull/484",
-            "occurred_at": "2026-10-15T18:29:18Z"
+            "source_id": "#1100",
+            "title": "fix(community): 空期間の overview で insights が null になる問題の恒常対応（totals の SUM に COALESCE）",
+            "url": "https://github.com/ivRooom/Herta/pull/1100",
+            "occurred_at": "2026-11-29T12:27:37Z"
           },
           {
             "kind": "pull_request",
-            "source_id": "#483",
-            "title": "feat(mbti): タイプ別イラストで診断レポートと保存画像を改善",
-            "url": "https://github.com/ivRooom/Herta/pull/483",
-            "occurred_at": "2026-10-15T18:11:24Z"
+            "source_id": "#1096",
+            "title": "feat(community): guild 脱退者をボードのランキングから除外する（#1091）",
+            "url": "https://github.com/ivRooom/Herta/pull/1096",
+            "occurred_at": "2026-11-29T07:45:19Z"
           },
           {
             "kind": "pull_request",
-            "source_id": "#481",
-            "title": "feat(mbti): 520問の診断・詳細レポート・画像保存とURL共有を追加",
-            "url": "https://github.com/ivRooom/Herta/pull/481",
-            "occurred_at": "2026-10-15T12:56:27Z"
+            "source_id": "#1087",
+            "title": "feat(community): チャンネル内ランキングと週間首位の供給を追加する (契約 v7、S10)",
+            "url": "https://github.com/ivRooom/Herta/pull/1087",
+            "occurred_at": "2026-11-29T00:56:28Z"
           }
         ],
-        "identity": "mbti"
+        "identity": "community"
       }
     ]
   }
