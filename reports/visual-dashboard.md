@@ -1,6 +1,6 @@
 # Writing Analytics — Decision Dashboard
 
-> Analytics as of: 2026-12-09 · Freshness as of: 2026-12-09 · Derived from Repository metadata / publication registry / stored metric snapshots
+> Analytics as of: 2026-12-10 · Freshness as of: 2026-12-10 · Derived from Repository metadata / publication registry / stored metric snapshots
 
 ## まず見る
 
@@ -10,19 +10,19 @@
 | Pipeline | Draft **1** / Review **0** |
 | Last published | **2026-09-15** |
 | Source freshness | Initial verification **5** / Verified **3** |
-| Metric snapshots | **104** / observed span **104d** |
+| Metric snapshots | **105** / observed span **105d** |
 | Data Quality | **3件 — 下のData Qualityを確認** |
 | Pipeline-only coverage gaps | **3** |
-| GitHub → Writing Funnel | Themes **121** / Events **304** |
+| GitHub → Writing Funnel | Themes **122** / Events **308** |
 | 次の記事候補 | [技術記事を書いていたら、「コードの外側」の方が気になってきた](../articles/draft/260827-engineer-thinking-place/article.md) (`draft`) |
 
 ### 今の判断
 
-- GitHub実装の未記事化evidence **304件** を、明示scopeで **121 themes** に整理しています。先頭theme: `ivRooom/Herta` / v1.1.0（1 events、代表: v1.1.0）。
+- GitHub実装の未記事化evidence **308件** を、明示scopeで **122 themes** に整理しています。先頭theme: `ivRooom/Herta` / v1.1.0（1 events、代表: v1.1.0）。
 - Published記事 **5件** はinitial verification未記録です。過去の確認日は推測せず、次回実確認時に `verified_at` を記録します。
 - 7日Trendを実データだけで分析できる状態です。
 - Data Quality findingが **3件** あります。記事追加より先に、必要ならmetadata整備対象として確認できます。
-- 次記事候補の主な根拠: `communication`, `domains:developer-productivity (103d since last post)`, `technologies:GitHub (107d since last post)`
+- 次記事候補の主な根拠: `communication`, `domains:developer-productivity (104d since last post)`, `technologies:GitHub (108d since last post)`
 
 ## Editorial Pipeline
 
@@ -37,7 +37,7 @@ draft / reviewにはあるが、公開済みPortfolioではまだ示せていな
 
 ## GitHub → Writing Funnel
 
-> GitHub snapshot as of: **2026-12-08**
+> GitHub snapshot as of: **2026-12-10**
 
 最近のpublic Repository実装を、明示的なConventional Commit scopeだけでtheme groupingして表示します。scopeが無いeventは無理にまとめません。tracked evidenceを含む監査用全件はContent Opportunities / Data Martで確認します。意味的な重複や重要度は推測しません。
 
@@ -45,9 +45,9 @@ draft / reviewにはあるが、公開済みPortfolioではまだ示せていな
 | --- | --- | ---: | --- | --- |
 | `ivRooom/Herta` | release | **1** | [v1.1.0](https://github.com/ivRooom/Herta/releases/tag/v1.1.0) | 2026-11-27 |
 | `ivRooom/Herta` | release | **1** | [v1.0.0](https://github.com/ivRooom/Herta/releases/tag/v1.0.0) | 2026-11-22 |
-| `ivRooom/Herta` | scope `bot` | **57** | [feat(bot): デイリー告知を暦日モデル（00:00 JST）へ統一する (ivrm-web #2523)](https://github.com/ivRooom/Herta/pull/1121) | 2026-12-04 |
+| `ivRooom/Herta` | scope `bot` | **58** | [fix(bot): クエストボード履歴の general/event を受理する (#1125)](https://github.com/ivRooom/Herta/pull/1126) | 2026-12-09 |
+| `ivRooom/Herta` | scope `valorant` | **27** | [feat(valorant): ポータル向け縛りガチャ結果の投稿ルートを追加する (S9-3, #1127)](https://github.com/ivRooom/Herta/pull/1128) | 2026-12-10 |
 | `ivRooom/Herta` | scope `studio` | **27** | [feat(studio): コミュニティ統計 read API に契約 v9（overview activity の onlineRanking）を追加する (#1107)](https://github.com/ivRooom/Herta/pull/1109) | 2026-11-30 |
-| `ivRooom/Herta` | scope `valorant` | **25** | [feat(valorant): 人狼のポータル API を追加する (S6-W-H, #1078)](https://github.com/ivRooom/Herta/pull/1116) | 2026-12-01 |
 | `ivRooom/Herta` | scope `vc-recap` | **17** | [feat(vc-recap): 録音削除申請をケース化しチケット起票へ分離する (#750 T2)](https://github.com/ivRooom/Herta/pull/1073) | 2026-11-28 |
 | `ivRooom/Herta` | scope `worker` | **9** | [feat(worker): アチーブメント通知の下限 none で全ランクを Web 行きにする (#1110)](https://github.com/ivRooom/Herta/pull/1112) | 2026-12-01 |
 | `ivRooom/Herta` | scope `daily-bonus` | **9** | [fix(daily-bonus): 受取失敗 (unavailable) の理由を保持してログ・台帳に残す (#1056)](https://github.com/ivRooom/Herta/pull/1057) | 2026-11-27 |
@@ -56,13 +56,13 @@ draft / reviewにはあるが、公開済みPortfolioではまだ示せていな
 | `ivRooom/Herta` | scope `daily` | **7** | [feat(daily): 受取・回答失敗時に運営通知ボタンとポータル誘導を追加する (#896)](https://github.com/ivRooom/Herta/pull/897) | 2026-11-14 |
 | `ivRooom/Herta` | scope `security` | **4** | [fix(security): Grypeゲート対象の脆弱性を解消する（依存更新 + busybox 1.37.0-r15）](https://github.com/ivRooom/Herta/pull/1120) | 2026-12-02 |
 
-Raw untracked evidence **304件** → deterministic theme **121件**。Compression: **2.51x**。
+Raw untracked evidence **308件** → deterministic theme **122件**。Compression: **2.52x**。
 
 Grouping: `release`は独立theme、`feat(scope)` / `fix(scope)`等は同一Repository内の明示scopeでgrouping、scope無しはsingleton。AI semantic clustering / significance scoreは使いません。
 
 ## Source Freshness
 
-> Freshness as of: **2026-12-09**
+> Freshness as of: **2026-12-10**
 
 技術的事実を最後に再確認した記録です。未記録の記事へ過去日付を推測して補完しません。現段階では任意のstale thresholdも置かず、initial verificationと経過日数をそのまま表示します。
 
@@ -73,9 +73,9 @@ Grouping: `release`は独立theme、`feat(scope)` / `fix(scope)`等は同一Repo
 | [GitHubプロフィールをライブな開発ダッシュボードにしてみた](../articles/published/github-profile-live-dashboard/article.md) | Needs initial verification | - | - | 0 |
 | [完成したと思ったコードが、PRを開いたら完成じゃなくなった](../articles/personal-dev-pr-ci.md) | Needs initial verification | - | - | 0 |
 | [生成AIをAPI呼び出しで終わらせない — Secret・Quota・Kill Switchを分けるAI Runtime設計](../articles/ai-runtime-safety-boundary.md) | Needs initial verification | - | - | 0 |
-| [自作GitHubプロフィールWidgetをStandalone OSSとして配布してみた](../articles/published/profile-signal-github-action/article.md) | Verified | 2026-08-28 | 103d | 0 |
-| [GitHub Actionsの無料枠が尽きたので、AWSにセルフホストのGraviton runnerを立てた](../articles/published/260831-selfhosted-graviton-runner/article.md) | Verified | 2026-09-04 | 96d | 2 |
-| [CI runnerを0台にしたかっただけなのに、2GBの壁とTerraformの「正解」にぶつかった](../articles/published/260831-runner-scale-to-zero-design/article.md) | Verified | 2026-09-15 | 85d | 3 |
+| [自作GitHubプロフィールWidgetをStandalone OSSとして配布してみた](../articles/published/profile-signal-github-action/article.md) | Verified | 2026-08-28 | 104d | 0 |
+| [GitHub Actionsの無料枠が尽きたので、AWSにセルフホストのGraviton runnerを立てた](../articles/published/260831-selfhosted-graviton-runner/article.md) | Verified | 2026-09-04 | 97d | 2 |
+| [CI runnerを0台にしたかっただけなのに、2GBの壁とTerraformの「正解」にぶつかった](../articles/published/260831-runner-scale-to-zero-design/article.md) | Verified | 2026-09-15 | 86d | 3 |
 
 ## Portfolio Coverage
 
@@ -104,18 +104,18 @@ reaction chartはlikes / stocks / bookmarks / commentsのみを描画します�
 | [生成AIをAPI呼び出しで終わらせない — Secret・Quota・Kill Switchを分けるAI Runtime設計](https://zenn.dev/mizzz-ivr/articles/ai-runtime-safety-boundary) | zenn | metrics error |
 | [完成したと思ったコードが、PRを開いたら完成じゃなくなった](https://zenn.dev/mizzz/articles/personal-dev-pr-ci) | zenn | likes 1 · bookmarks 0 · comments 0 · page_views unavailable |
 | [CI runnerを0台にしたかっただけなのに、2GBの壁とTerraformの「正解」にぶつかった](https://qiita.com/mizzz-ivr/items/a9f22a303c22b774963c) | qiita | likes 0 · stocks 0 · comments 0 · page_views 386 |
-| [GitHub Actionsの無料枠が尽きたので、AWSにセルフホストのGraviton runnerを立てた](https://qiita.com/mizzz-ivr/items/e4c663c7f5d3f82fd0a9) | qiita | likes 0 · stocks 0 · comments 0 · page_views 391 |
+| [GitHub Actionsの無料枠が尽きたので、AWSにセルフホストのGraviton runnerを立てた](https://qiita.com/mizzz-ivr/items/e4c663c7f5d3f82fd0a9) | qiita | likes 0 · stocks 0 · comments 0 · page_views 394 |
 | [GitHubプロフィールREADMEに「今日の開発活動」を自動表示してみた](https://qiita.com/mizzz-ivr/items/73bd3a3874aa8adacc1a) | qiita | likes 0 · stocks 2 · comments 0 · page_views 365 |
 | [GitHubプロフィールをライブな開発ダッシュボードにしてみた](https://qiita.com/mizzz-ivr/items/b5cc51f17c9d9e69f630) | qiita | likes 0 · stocks 0 · comments 0 · page_views 332 |
-| [自作GitHubプロフィールWidgetをStandalone OSSとして配布してみた](https://qiita.com/mizzz-ivr/items/f20a2d58f623097a5904) | qiita | likes 1 · stocks 1 · comments 0 · page_views 463 |
+| [自作GitHubプロフィールWidgetをStandalone OSSとして配布してみた](https://qiita.com/mizzz-ivr/items/f20a2d58f623097a5904) | qiita | likes 1 · stocks 1 · comments 0 · page_views 465 |
 | [AI開発エージェントを「Repository is the Source of Truth」で動かしたら個人開発がかなり変わった話](https://qiita.com/mizzz-ivr/items/44cd3077d732eea1bf6e) | qiita | likes 0 · stocks 0 · comments 0 · page_views 550 |
 
 ## Trend Readiness
 
-- Snapshot count: **104**
+- Snapshot count: **105**
 - First snapshot: **2026-08-27**
-- Latest snapshot: **2026-12-09**
-- Observed span: **104 days**
+- Latest snapshot: **2026-12-10**
+- Observed span: **105 days**
 
 | Window | Status |
 | --- | --- |
