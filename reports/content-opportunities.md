@@ -1,6 +1,6 @@
 # Content Gap / Next Article Opportunities
 
-> As of: 2026-12-14
+> As of: 2026-12-16
 
 Repository metadataから再生成するderived reportです。本文やbacklog自由文から技術分類を推測せず、明示されたmetadataだけを使います。
 
@@ -27,76 +27,76 @@ external reactionは4番目の補助情報で、反応が良いテーマだけ�
 
 | Value | Published | Last published | Age | 30d | 90d | 365d |
 | --- | ---: | --- | ---: | :---: | :---: | :---: |
-| 個人開発 | 4 | 2026-09-08 | 97d | — | — | ✓ |
-| ci | 3 | 2026-09-15 | 90d | — | ✓ | ✓ |
-| GitHub | 3 | 2026-08-28 | 108d | — | — | ✓ |
-| GitHubActions | 3 | 2026-08-28 | 108d | — | — | ✓ |
-| Python | 3 | 2026-08-28 | 108d | — | — | ✓ |
-| aws | 2 | 2026-09-15 | 90d | — | ✓ | ✓ |
-| github | 2 | 2026-09-08 | 97d | — | — | ✓ |
-| github-actions | 2 | 2026-09-15 | 90d | — | ✓ | ✓ |
-| GitHubAPI | 2 | 2026-08-27 | 109d | — | — | ✓ |
-| individual-development | 2 | 2026-09-04 | 101d | — | — | ✓ |
-| self-hosted-runner | 2 | 2026-09-15 | 90d | — | ✓ | ✓ |
-| 生成ai | 2 | 2026-09-08 | 97d | — | — | ✓ |
-| ai-development | 1 | 2026-08-24 | 112d | — | — | ✓ |
-| architecture | 1 | 2026-08-27 | 109d | — | — | ✓ |
-| githubactions | 1 | 2026-09-08 | 97d | — | — | ✓ |
-| openai | 1 | 2026-08-27 | 109d | — | — | ✓ |
-| OSS | 1 | 2026-08-28 | 108d | — | — | ✓ |
-| security | 1 | 2026-08-27 | 109d | — | — | ✓ |
-| terraform | 1 | 2026-09-15 | 90d | — | ✓ | ✓ |
-| typescript | 1 | 2026-08-27 | 109d | — | — | ✓ |
+| 個人開発 | 4 | 2026-09-08 | 99d | — | — | ✓ |
+| ci | 3 | 2026-09-15 | 92d | — | — | ✓ |
+| GitHub | 3 | 2026-08-28 | 110d | — | — | ✓ |
+| GitHubActions | 3 | 2026-08-28 | 110d | — | — | ✓ |
+| Python | 3 | 2026-08-28 | 110d | — | — | ✓ |
+| aws | 2 | 2026-09-15 | 92d | — | — | ✓ |
+| github | 2 | 2026-09-08 | 99d | — | — | ✓ |
+| github-actions | 2 | 2026-09-15 | 92d | — | — | ✓ |
+| GitHubAPI | 2 | 2026-08-27 | 111d | — | — | ✓ |
+| individual-development | 2 | 2026-09-04 | 103d | — | — | ✓ |
+| self-hosted-runner | 2 | 2026-09-15 | 92d | — | — | ✓ |
+| 生成ai | 2 | 2026-09-08 | 99d | — | — | ✓ |
+| ai-development | 1 | 2026-08-24 | 114d | — | — | ✓ |
+| architecture | 1 | 2026-08-27 | 111d | — | — | ✓ |
+| githubactions | 1 | 2026-09-08 | 99d | — | — | ✓ |
+| openai | 1 | 2026-08-27 | 111d | — | — | ✓ |
+| OSS | 1 | 2026-08-28 | 110d | — | — | ✓ |
+| security | 1 | 2026-08-27 | 111d | — | — | ✓ |
+| terraform | 1 | 2026-09-15 | 92d | — | — | ✓ |
+| typescript | 1 | 2026-08-27 | 111d | — | — | ✓ |
 
 ### domains
 
 | Value | Published | Last published | Age | 30d | 90d | 365d |
 | --- | ---: | --- | ---: | :---: | :---: | :---: |
-| devops | 5 | 2026-09-15 | 90d | — | ✓ | ✓ |
-| developer-productivity | 4 | 2026-08-28 | 108d | — | — | ✓ |
-| ai | 2 | 2026-08-27 | 109d | — | — | ✓ |
-| infra | 2 | 2026-09-15 | 90d | — | ✓ | ✓ |
+| devops | 5 | 2026-09-15 | 92d | — | — | ✓ |
+| developer-productivity | 4 | 2026-08-28 | 110d | — | — | ✓ |
+| ai | 2 | 2026-08-27 | 111d | — | — | ✓ |
+| infra | 2 | 2026-09-15 | 92d | — | — | ✓ |
 
 ### languages
 
 | Value | Published | Last published | Age | 30d | 90d | 365d |
 | --- | ---: | --- | ---: | :---: | :---: | :---: |
-| Python | 3 | 2026-08-28 | 108d | — | — | ✓ |
-| TypeScript | 1 | 2026-08-27 | 109d | — | — | ✓ |
+| Python | 3 | 2026-08-28 | 110d | — | — | ✓ |
+| TypeScript | 1 | 2026-08-27 | 111d | — | — | ✓ |
 
 ### technologies
 
 | Value | Published | Last published | Age | 30d | 90d | 365d |
 | --- | ---: | --- | ---: | :---: | :---: | :---: |
-| GitHub Actions | 6 | 2026-09-15 | 90d | — | ✓ | ✓ |
-| AWS EC2 | 2 | 2026-09-15 | 90d | — | ✓ | ✓ |
-| GitHub API | 2 | 2026-08-27 | 109d | — | — | ✓ |
-| Terraform | 2 | 2026-09-15 | 90d | — | ✓ | ✓ |
-| Amazon Linux 2023 | 1 | 2026-09-04 | 101d | — | — | ✓ |
-| AWS Graviton | 1 | 2026-09-04 | 101d | — | — | ✓ |
-| AWS Lambda | 1 | 2026-09-15 | 90d | — | ✓ | ✓ |
-| GitHub | 1 | 2026-08-24 | 112d | — | — | ✓ |
-| GitHub Events API | 1 | 2026-08-27 | 109d | — | — | ✓ |
-| GitHub Issues | 1 | 2026-08-24 | 112d | — | — | ✓ |
-| GitHub Pull Requests | 1 | 2026-08-24 | 112d | — | — | ✓ |
-| GitHub Releases | 1 | 2026-08-28 | 108d | — | — | ✓ |
-| GitHub Search API | 1 | 2026-08-26 | 110d | — | — | ✓ |
-| github-aws-runners | 1 | 2026-09-15 | 90d | — | ✓ | ✓ |
-| OpenAI API | 1 | 2026-08-27 | 109d | — | — | ✓ |
+| GitHub Actions | 6 | 2026-09-15 | 92d | — | — | ✓ |
+| AWS EC2 | 2 | 2026-09-15 | 92d | — | — | ✓ |
+| GitHub API | 2 | 2026-08-27 | 111d | — | — | ✓ |
+| Terraform | 2 | 2026-09-15 | 92d | — | — | ✓ |
+| Amazon Linux 2023 | 1 | 2026-09-04 | 103d | — | — | ✓ |
+| AWS Graviton | 1 | 2026-09-04 | 103d | — | — | ✓ |
+| AWS Lambda | 1 | 2026-09-15 | 92d | — | — | ✓ |
+| GitHub | 1 | 2026-08-24 | 114d | — | — | ✓ |
+| GitHub Events API | 1 | 2026-08-27 | 111d | — | — | ✓ |
+| GitHub Issues | 1 | 2026-08-24 | 114d | — | — | ✓ |
+| GitHub Pull Requests | 1 | 2026-08-24 | 114d | — | — | ✓ |
+| GitHub Releases | 1 | 2026-08-28 | 110d | — | — | ✓ |
+| GitHub Search API | 1 | 2026-08-26 | 112d | — | — | ✓ |
+| github-aws-runners | 1 | 2026-09-15 | 92d | — | — | ✓ |
+| OpenAI API | 1 | 2026-08-27 | 111d | — | — | ✓ |
 
 ### portfolio_signals
 
 | Value | Published | Last published | Age | 30d | 90d | 365d |
 | --- | ---: | --- | ---: | :---: | :---: | :---: |
-| architecture | 4 | 2026-09-15 | 90d | — | ✓ | ✓ |
-| automation | 4 | 2026-09-04 | 101d | — | — | ✓ |
-| infrastructure | 2 | 2026-09-15 | 90d | — | ✓ | ✓ |
-| ai-assisted-development | 1 | 2026-08-24 | 112d | — | — | ✓ |
-| ci | 1 | 2026-09-04 | 101d | — | — | ✓ |
-| ci-cd | 1 | 2026-08-26 | 110d | — | — | ✓ |
-| cost-optimization | 1 | 2026-09-15 | 90d | — | ✓ | ✓ |
-| development-process | 1 | 2026-08-24 | 112d | — | — | ✓ |
-| oss | 1 | 2026-08-28 | 108d | — | — | ✓ |
+| architecture | 4 | 2026-09-15 | 92d | — | — | ✓ |
+| automation | 4 | 2026-09-04 | 103d | — | — | ✓ |
+| infrastructure | 2 | 2026-09-15 | 92d | — | — | ✓ |
+| ai-assisted-development | 1 | 2026-08-24 | 114d | — | — | ✓ |
+| ci | 1 | 2026-09-04 | 103d | — | — | ✓ |
+| ci-cd | 1 | 2026-08-26 | 112d | — | — | ✓ |
+| cost-optimization | 1 | 2026-09-15 | 92d | — | — | ✓ |
+| development-process | 1 | 2026-08-24 | 114d | — | — | ✓ |
+| oss | 1 | 2026-08-28 | 110d | — | — | ✓ |
 
 ## Pipeline-only Coverage Gaps
 
@@ -112,7 +112,7 @@ draft / reviewには存在するが、公開済み記事ではまだ示せてい
 - Status: `draft`
 - Portfolio gap: `communication`
 - Implementation evidence: `mizzz-ivr/tech-writing`
-- Coverage gap / recency: domains:developer-productivity (108d since last post); technologies:GitHub (112d since last post)
+- Coverage gap / recency: domains:developer-productivity (110d since last post); technologies:GitHub (114d since last post)
 - Related positive-reaction context: 2 published article(s)
 
 ## Backlog Hygiene / Overlap
