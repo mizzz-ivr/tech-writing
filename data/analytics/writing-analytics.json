@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "overview": {
     "tracked_articles": 9,
     "published_articles": 8,
@@ -12,8 +12,8 @@
     "pipeline_only_coverage_gaps": 3,
     "freshness_needs_initial_verification": 5,
     "backlog_items": 48,
-    "github_untracked_evidence": 279,
-    "github_untracked_themes": 113
+    "github_untracked_evidence": 266,
+    "github_untracked_themes": 102
   },
   "pipeline": {
     "draft": 1,
@@ -22,10 +22,10 @@
     "archived": 0
   },
   "trend_readiness": {
-    "snapshot_count": 110,
+    "snapshot_count": 111,
     "first_snapshot_at": "2026-08-27",
-    "last_snapshot_at": "2026-12-17",
-    "observed_span_days": 112,
+    "last_snapshot_at": "2026-12-18",
+    "observed_span_days": 113,
     "windows": {
       "7": true,
       "30": true,
@@ -33,11 +33,11 @@
     }
   },
   "freshness": {
-    "as_of": "2026-12-17",
+    "as_of": "2026-12-18",
     "published_articles": 8,
     "verified_articles": 3,
     "needs_initial_verification": 5,
-    "oldest_verification_age_days": 111,
+    "oldest_verification_age_days": 112,
     "articles": [
       {
         "slug": "repository-is-source-of-truth",
@@ -90,7 +90,7 @@
         "path": "articles/published/profile-signal-github-action/article.md",
         "status": "verified",
         "verified_at": "2026-08-28",
-        "days_since_verified": 111,
+        "days_since_verified": 112,
         "source_ref_count": 0
       },
       {
@@ -99,7 +99,7 @@
         "path": "articles/published/260831-selfhosted-graviton-runner/article.md",
         "status": "verified",
         "verified_at": "2026-09-04",
-        "days_since_verified": 104,
+        "days_since_verified": 105,
         "source_ref_count": 2
       },
       {
@@ -108,7 +108,7 @@
         "path": "articles/published/260831-runner-scale-to-zero-design/article.md",
         "status": "verified",
         "verified_at": "2026-09-15",
-        "days_since_verified": 93,
+        "days_since_verified": 94,
         "source_ref_count": 3
       }
     ]
@@ -120,7 +120,7 @@
           "value": "個人開発",
           "published_count": 4,
           "last_published_at": "2026-09-08",
-          "days_since_last": 100,
+          "days_since_last": 101,
           "windows": {
             "30": false,
             "90": false,
@@ -131,7 +131,7 @@
           "value": "ci",
           "published_count": 3,
           "last_published_at": "2026-09-15",
-          "days_since_last": 93,
+          "days_since_last": 94,
           "windows": {
             "30": false,
             "90": false,
@@ -142,7 +142,7 @@
           "value": "GitHub",
           "published_count": 3,
           "last_published_at": "2026-08-28",
-          "days_since_last": 111,
+          "days_since_last": 112,
           "windows": {
             "30": false,
             "90": false,
@@ -153,7 +153,7 @@
           "value": "GitHubActions",
           "published_count": 3,
           "last_published_at": "2026-08-28",
-          "days_since_last": 111,
+          "days_since_last": 112,
           "windows": {
             "30": false,
             "90": false,
@@ -164,7 +164,7 @@
           "value": "Python",
           "published_count": 3,
           "last_published_at": "2026-08-28",
-          "days_since_last": 111,
+          "days_since_last": 112,
           "windows": {
             "30": false,
             "90": false,
@@ -175,7 +175,7 @@
           "value": "aws",
           "published_count": 2,
           "last_published_at": "2026-09-15",
-          "days_since_last": 93,
+          "days_since_last": 94,
           "windows": {
             "30": false,
             "90": false,
@@ -186,7 +186,7 @@
           "value": "github",
           "published_count": 2,
           "last_published_at": "2026-09-08",
-          "days_since_last": 100,
+          "days_since_last": 101,
           "windows": {
             "30": false,
             "90": false,
@@ -197,7 +197,7 @@
           "value": "github-actions",
           "published_count": 2,
           "last_published_at": "2026-09-15",
-          "days_since_last": 93,
+          "days_since_last": 94,
           "windows": {
             "30": false,
             "90": false,
@@ -208,7 +208,7 @@
           "value": "GitHubAPI",
           "published_count": 2,
           "last_published_at": "2026-08-27",
-          "days_since_last": 112,
+          "days_since_last": 113,
           "windows": {
             "30": false,
             "90": false,
@@ -219,7 +219,7 @@
           "value": "individual-development",
           "published_count": 2,
           "last_published_at": "2026-09-04",
-          "days_since_last": 104,
+          "days_since_last": 105,
           "windows": {
             "30": false,
             "90": false,
@@ -230,7 +230,7 @@
           "value": "self-hosted-runner",
           "published_count": 2,
           "last_published_at": "2026-09-15",
-          "days_since_last": 93,
+          "days_since_last": 94,
           "windows": {
             "30": false,
             "90": false,
@@ -241,7 +241,7 @@
           "value": "生成ai",
           "published_count": 2,
           "last_published_at": "2026-09-08",
-          "days_since_last": 100,
+          "days_since_last": 101,
           "windows": {
             "30": false,
             "90": false,
@@ -252,7 +252,7 @@
           "value": "ai-development",
           "published_count": 1,
           "last_published_at": "2026-08-24",
-          "days_since_last": 115,
+          "days_since_last": 116,
           "windows": {
             "30": false,
             "90": false,
@@ -263,7 +263,7 @@
           "value": "architecture",
           "published_count": 1,
           "last_published_at": "2026-08-27",
-          "days_since_last": 112,
+          "days_since_last": 113,
           "windows": {
             "30": false,
             "90": false,
@@ -274,7 +274,7 @@
           "value": "githubactions",
           "published_count": 1,
           "last_published_at": "2026-09-08",
-          "days_since_last": 100,
+          "days_since_last": 101,
           "windows": {
             "30": false,
             "90": false,
@@ -285,7 +285,7 @@
           "value": "openai",
           "published_count": 1,
           "last_published_at": "2026-08-27",
-          "days_since_last": 112,
+          "days_since_last": 113,
           "windows": {
             "30": false,
             "90": false,
@@ -296,7 +296,7 @@
           "value": "OSS",
           "published_count": 1,
           "last_published_at": "2026-08-28",
-          "days_since_last": 111,
+          "days_since_last": 112,
           "windows": {
             "30": false,
             "90": false,
@@ -307,7 +307,7 @@
           "value": "security",
           "published_count": 1,
           "last_published_at": "2026-08-27",
-          "days_since_last": 112,
+          "days_since_last": 113,
           "windows": {
             "30": false,
             "90": false,
@@ -318,7 +318,7 @@
           "value": "terraform",
           "published_count": 1,
           "last_published_at": "2026-09-15",
-          "days_since_last": 93,
+          "days_since_last": 94,
           "windows": {
             "30": false,
             "90": false,
@@ -329,7 +329,7 @@
           "value": "typescript",
           "published_count": 1,
           "last_published_at": "2026-08-27",
-          "days_since_last": 112,
+          "days_since_last": 113,
           "windows": {
             "30": false,
             "90": false,
@@ -349,7 +349,7 @@
           "value": "devops",
           "published_count": 5,
           "last_published_at": "2026-09-15",
-          "days_since_last": 93,
+          "days_since_last": 94,
           "windows": {
             "30": false,
             "90": false,
@@ -360,7 +360,7 @@
           "value": "developer-productivity",
           "published_count": 4,
           "last_published_at": "2026-08-28",
-          "days_since_last": 111,
+          "days_since_last": 112,
           "windows": {
             "30": false,
             "90": false,
@@ -371,7 +371,7 @@
           "value": "ai",
           "published_count": 2,
           "last_published_at": "2026-08-27",
-          "days_since_last": 112,
+          "days_since_last": 113,
           "windows": {
             "30": false,
             "90": false,
@@ -382,7 +382,7 @@
           "value": "infra",
           "published_count": 2,
           "last_published_at": "2026-09-15",
-          "days_since_last": 93,
+          "days_since_last": 94,
           "windows": {
             "30": false,
             "90": false,
@@ -399,7 +399,7 @@
           "value": "Python",
           "published_count": 3,
           "last_published_at": "2026-08-28",
-          "days_since_last": 111,
+          "days_since_last": 112,
           "windows": {
             "30": false,
             "90": false,
@@ -410,7 +410,7 @@
           "value": "TypeScript",
           "published_count": 1,
           "last_published_at": "2026-08-27",
-          "days_since_last": 112,
+          "days_since_last": 113,
           "windows": {
             "30": false,
             "90": false,
@@ -427,7 +427,7 @@
           "value": "GitHub Actions",
           "published_count": 6,
           "last_published_at": "2026-09-15",
-          "days_since_last": 93,
+          "days_since_last": 94,
           "windows": {
             "30": false,
             "90": false,
@@ -438,7 +438,7 @@
           "value": "AWS EC2",
           "published_count": 2,
           "last_published_at": "2026-09-15",
-          "days_since_last": 93,
+          "days_since_last": 94,
           "windows": {
             "30": false,
             "90": false,
@@ -449,7 +449,7 @@
           "value": "GitHub API",
           "published_count": 2,
           "last_published_at": "2026-08-27",
-          "days_since_last": 112,
+          "days_since_last": 113,
           "windows": {
             "30": false,
             "90": false,
@@ -460,7 +460,7 @@
           "value": "Terraform",
           "published_count": 2,
           "last_published_at": "2026-09-15",
-          "days_since_last": 93,
+          "days_since_last": 94,
           "windows": {
             "30": false,
             "90": false,
@@ -471,7 +471,7 @@
           "value": "Amazon Linux 2023",
           "published_count": 1,
           "last_published_at": "2026-09-04",
-          "days_since_last": 104,
+          "days_since_last": 105,
           "windows": {
             "30": false,
             "90": false,
@@ -482,7 +482,7 @@
           "value": "AWS Graviton",
           "published_count": 1,
           "last_published_at": "2026-09-04",
-          "days_since_last": 104,
+          "days_since_last": 105,
           "windows": {
             "30": false,
             "90": false,
@@ -493,7 +493,7 @@
           "value": "AWS Lambda",
           "published_count": 1,
           "last_published_at": "2026-09-15",
-          "days_since_last": 93,
+          "days_since_last": 94,
           "windows": {
             "30": false,
             "90": false,
@@ -504,7 +504,7 @@
           "value": "GitHub",
           "published_count": 1,
           "last_published_at": "2026-08-24",
-          "days_since_last": 115,
+          "days_since_last": 116,
           "windows": {
             "30": false,
             "90": false,
@@ -515,7 +515,7 @@
           "value": "GitHub Events API",
           "published_count": 1,
           "last_published_at": "2026-08-27",
-          "days_since_last": 112,
+          "days_since_last": 113,
           "windows": {
             "30": false,
             "90": false,
@@ -526,7 +526,7 @@
           "value": "GitHub Issues",
           "published_count": 1,
           "last_published_at": "2026-08-24",
-          "days_since_last": 115,
+          "days_since_last": 116,
           "windows": {
             "30": false,
             "90": false,
@@ -537,7 +537,7 @@
           "value": "GitHub Pull Requests",
           "published_count": 1,
           "last_published_at": "2026-08-24",
-          "days_since_last": 115,
+          "days_since_last": 116,
           "windows": {
             "30": false,
             "90": false,
@@ -548,7 +548,7 @@
           "value": "GitHub Releases",
           "published_count": 1,
           "last_published_at": "2026-08-28",
-          "days_since_last": 111,
+          "days_since_last": 112,
           "windows": {
             "30": false,
             "90": false,
@@ -559,7 +559,7 @@
           "value": "GitHub Search API",
           "published_count": 1,
           "last_published_at": "2026-08-26",
-          "days_since_last": 113,
+          "days_since_last": 114,
           "windows": {
             "30": false,
             "90": false,
@@ -570,7 +570,7 @@
           "value": "github-aws-runners",
           "published_count": 1,
           "last_published_at": "2026-09-15",
-          "days_since_last": 93,
+          "days_since_last": 94,
           "windows": {
             "30": false,
             "90": false,
@@ -581,7 +581,7 @@
           "value": "OpenAI API",
           "published_count": 1,
           "last_published_at": "2026-08-27",
-          "days_since_last": 112,
+          "days_since_last": 113,
           "windows": {
             "30": false,
             "90": false,
@@ -598,7 +598,7 @@
           "value": "architecture",
           "published_count": 4,
           "last_published_at": "2026-09-15",
-          "days_since_last": 93,
+          "days_since_last": 94,
           "windows": {
             "30": false,
             "90": false,
@@ -609,7 +609,7 @@
           "value": "automation",
           "published_count": 4,
           "last_published_at": "2026-09-04",
-          "days_since_last": 104,
+          "days_since_last": 105,
           "windows": {
             "30": false,
             "90": false,
@@ -620,7 +620,7 @@
           "value": "infrastructure",
           "published_count": 2,
           "last_published_at": "2026-09-15",
-          "days_since_last": 93,
+          "days_since_last": 94,
           "windows": {
             "30": false,
             "90": false,
@@ -631,7 +631,7 @@
           "value": "ai-assisted-development",
           "published_count": 1,
           "last_published_at": "2026-08-24",
-          "days_since_last": 115,
+          "days_since_last": 116,
           "windows": {
             "30": false,
             "90": false,
@@ -642,7 +642,7 @@
           "value": "ci",
           "published_count": 1,
           "last_published_at": "2026-09-04",
-          "days_since_last": 104,
+          "days_since_last": 105,
           "windows": {
             "30": false,
             "90": false,
@@ -653,7 +653,7 @@
           "value": "ci-cd",
           "published_count": 1,
           "last_published_at": "2026-08-26",
-          "days_since_last": 113,
+          "days_since_last": 114,
           "windows": {
             "30": false,
             "90": false,
@@ -664,7 +664,7 @@
           "value": "cost-optimization",
           "published_count": 1,
           "last_published_at": "2026-09-15",
-          "days_since_last": 93,
+          "days_since_last": 94,
           "windows": {
             "30": false,
             "90": false,
@@ -675,7 +675,7 @@
           "value": "development-process",
           "published_count": 1,
           "last_published_at": "2026-08-24",
-          "days_since_last": 115,
+          "days_since_last": 116,
           "windows": {
             "30": false,
             "90": false,
@@ -686,7 +686,7 @@
           "value": "oss",
           "published_count": 1,
           "last_published_at": "2026-08-28",
-          "days_since_last": 111,
+          "days_since_last": 112,
           "windows": {
             "30": false,
             "90": false,
@@ -711,7 +711,7 @@
         "likes": 1,
         "stocks": 3,
         "comments": 0,
-        "page_views": 2567
+        "page_views": 2583
       }
     },
     "observations": [
@@ -742,7 +742,7 @@
           "likes": 0,
           "stocks": 0,
           "comments": 0,
-          "page_views": 399
+          "page_views": 401
         }
       },
       {
@@ -753,7 +753,7 @@
           "likes": 0,
           "stocks": 0,
           "comments": 0,
-          "page_views": 416
+          "page_views": 420
         }
       },
       {
@@ -764,7 +764,7 @@
           "likes": 0,
           "stocks": 2,
           "comments": 0,
-          "page_views": 376
+          "page_views": 378
         }
       },
       {
@@ -775,7 +775,7 @@
           "likes": 0,
           "stocks": 0,
           "comments": 0,
-          "page_views": 338
+          "page_views": 339
         }
       },
       {
@@ -786,7 +786,7 @@
           "likes": 1,
           "stocks": 1,
           "comments": 0,
-          "page_views": 477
+          "page_views": 479
         }
       },
       {
@@ -797,7 +797,7 @@
           "likes": 0,
           "stocks": 0,
           "comments": 0,
-          "page_views": 561
+          "page_views": 566
         }
       }
     ],
@@ -813,10 +813,10 @@
         "communication"
       ],
       "coverage_gaps": [
-        "domains:developer-productivity (111d since last post)",
-        "technologies:GitHub (115d since last post)"
+        "domains:developer-productivity (112d since last post)",
+        "technologies:GitHub (116d since last post)"
       ],
-      "oldest_gap_age_days": 115,
+      "oldest_gap_age_days": 116,
       "source_evidence_recorded": true,
       "source_repository_count": 1,
       "related_positive_reaction_articles": 2,
@@ -1177,7 +1177,7 @@
     }
   ],
   "github_writing_funnel": {
-    "as_of": "2026-12-17",
+    "as_of": "2026-12-18",
     "snapshot_available": true,
     "monitored_repositories": [
       "ivRooom/Herta",
@@ -1186,8 +1186,8 @@
       "mizzz-ivr/ivmz-home",
       "mizzz-ivr/mizzz-ivr"
     ],
-    "evidence_count": 279,
-    "untracked_count": 279,
+    "evidence_count": 266,
+    "untracked_count": 266,
     "tracked_count": 0,
     "candidates": [
       {
@@ -1481,8 +1481,8 @@
         "title_similarity": 0.194
       }
     ],
-    "untracked_theme_count": 113,
-    "compression_ratio": 2.47,
+    "untracked_theme_count": 102,
+    "compression_ratio": 2.61,
     "theme_groups": [
       {
         "repository": "ivRooom/Herta",
@@ -1711,48 +1711,6 @@
       {
         "repository": "ivRooom/Herta",
         "grouping": "explicit_scope",
-        "scope": "daily-bonus",
-        "label": "daily-bonus",
-        "event_count": 9,
-        "latest_at": "2026-11-27T06:01:58Z",
-        "kinds": [
-          "pull_request"
-        ],
-        "representative": {
-          "kind": "pull_request",
-          "source_id": "#1057",
-          "title": "fix(daily-bonus): 受取失敗 (unavailable) の理由を保持してログ・台帳に残す (#1056)",
-          "url": "https://github.com/ivRooom/Herta/pull/1057",
-          "occurred_at": "2026-11-27T06:01:58Z"
-        },
-        "evidence": [
-          {
-            "kind": "pull_request",
-            "source_id": "#1057",
-            "title": "fix(daily-bonus): 受取失敗 (unavailable) の理由を保持してログ・台帳に残す (#1056)",
-            "url": "https://github.com/ivRooom/Herta/pull/1057",
-            "occurred_at": "2026-11-27T06:01:58Z"
-          },
-          {
-            "kind": "pull_request",
-            "source_id": "#957",
-            "title": "feat(daily-bonus): バンドル動画（契約v2・リンク方式）に対応する (#766 D3)",
-            "url": "https://github.com/ivRooom/Herta/pull/957",
-            "occurred_at": "2026-11-21T08:39:18Z"
-          },
-          {
-            "kind": "pull_request",
-            "source_id": "#956",
-            "title": "feat(daily-bonus): クエスト確認ボタンとクエストボードリンクを追加する (#954)",
-            "url": "https://github.com/ivRooom/Herta/pull/956",
-            "occurred_at": "2026-11-21T07:25:59Z"
-          }
-        ],
-        "identity": "daily-bonus"
-      },
-      {
-        "repository": "ivRooom/Herta",
-        "grouping": "explicit_scope",
         "scope": "release",
         "label": "release",
         "event_count": 9,
@@ -1795,6 +1753,48 @@
       {
         "repository": "ivRooom/Herta",
         "grouping": "explicit_scope",
+        "scope": "daily-bonus",
+        "label": "daily-bonus",
+        "event_count": 8,
+        "latest_at": "2026-11-27T06:01:58Z",
+        "kinds": [
+          "pull_request"
+        ],
+        "representative": {
+          "kind": "pull_request",
+          "source_id": "#1057",
+          "title": "fix(daily-bonus): 受取失敗 (unavailable) の理由を保持してログ・台帳に残す (#1056)",
+          "url": "https://github.com/ivRooom/Herta/pull/1057",
+          "occurred_at": "2026-11-27T06:01:58Z"
+        },
+        "evidence": [
+          {
+            "kind": "pull_request",
+            "source_id": "#1057",
+            "title": "fix(daily-bonus): 受取失敗 (unavailable) の理由を保持してログ・台帳に残す (#1056)",
+            "url": "https://github.com/ivRooom/Herta/pull/1057",
+            "occurred_at": "2026-11-27T06:01:58Z"
+          },
+          {
+            "kind": "pull_request",
+            "source_id": "#957",
+            "title": "feat(daily-bonus): バンドル動画（契約v2・リンク方式）に対応する (#766 D3)",
+            "url": "https://github.com/ivRooom/Herta/pull/957",
+            "occurred_at": "2026-11-21T08:39:18Z"
+          },
+          {
+            "kind": "pull_request",
+            "source_id": "#956",
+            "title": "feat(daily-bonus): クエスト確認ボタンとクエストボードリンクを追加する (#954)",
+            "url": "https://github.com/ivRooom/Herta/pull/956",
+            "occurred_at": "2026-11-21T07:25:59Z"
+          }
+        ],
+        "identity": "daily-bonus"
+      },
+      {
+        "repository": "ivRooom/Herta",
+        "grouping": "explicit_scope",
         "scope": "community",
         "label": "community",
         "event_count": 5,
@@ -1833,48 +1833,6 @@
           }
         ],
         "identity": "community"
-      },
-      {
-        "repository": "ivRooom/Herta",
-        "grouping": "explicit_scope",
-        "scope": "db",
-        "label": "db",
-        "event_count": 5,
-        "latest_at": "2026-11-27T14:18:59Z",
-        "kinds": [
-          "pull_request"
-        ],
-        "representative": {
-          "kind": "pull_request",
-          "source_id": "#1064",
-          "title": "fix(db): birthday_celebrations の local_date CHECK（二重エスケープ）を張り直す (#1063)",
-          "url": "https://github.com/ivRooom/Herta/pull/1064",
-          "occurred_at": "2026-11-27T14:18:59Z"
-        },
-        "evidence": [
-          {
-            "kind": "pull_request",
-            "source_id": "#1064",
-            "title": "fix(db): birthday_celebrations の local_date CHECK（二重エスケープ）を張り直す (#1063)",
-            "url": "https://github.com/ivRooom/Herta/pull/1064",
-            "occurred_at": "2026-11-27T14:18:59Z"
-          },
-          {
-            "kind": "pull_request",
-            "source_id": "#938",
-            "title": "feat(db): anniversary_events テーブルを撤去する (#880)",
-            "url": "https://github.com/ivRooom/Herta/pull/938",
-            "occurred_at": "2026-11-19T04:11:44Z"
-          },
-          {
-            "kind": "pull_request",
-            "source_id": "#937",
-            "title": "refactor(db): 記念日バンクのDB関数を撤去する (#880)",
-            "url": "https://github.com/ivRooom/Herta/pull/937",
-            "occurred_at": "2026-11-19T03:00:39Z"
-          }
-        ],
-        "identity": "db"
       },
       {
         "repository": "ivRooom/Herta",
@@ -1959,6 +1917,48 @@
           }
         ],
         "identity": "scene"
+      },
+      {
+        "repository": "ivRooom/Herta",
+        "grouping": "explicit_scope",
+        "scope": "compose",
+        "label": "compose",
+        "event_count": 4,
+        "latest_at": "2026-12-13T07:29:27Z",
+        "kinds": [
+          "pull_request"
+        ],
+        "representative": {
+          "kind": "pull_request",
+          "source_id": "#1141",
+          "title": "fix(compose): bot に HERTA_SUBMIT_BOT_SECRET を配線する (ivrm-web #2600 G3)",
+          "url": "https://github.com/ivRooom/Herta/pull/1141",
+          "occurred_at": "2026-12-13T07:29:27Z"
+        },
+        "evidence": [
+          {
+            "kind": "pull_request",
+            "source_id": "#1141",
+            "title": "fix(compose): bot に HERTA_SUBMIT_BOT_SECRET を配線する (ivrm-web #2600 G3)",
+            "url": "https://github.com/ivRooom/Herta/pull/1141",
+            "occurred_at": "2026-12-13T07:29:27Z"
+          },
+          {
+            "kind": "pull_request",
+            "source_id": "#1032",
+            "title": "fix(compose): worker に HERTA_TICKET_SECRET を配線する (#1031)",
+            "url": "https://github.com/ivRooom/Herta/pull/1032",
+            "occurred_at": "2026-11-26T08:11:04Z"
+          },
+          {
+            "kind": "pull_request",
+            "source_id": "#902",
+            "title": "fix(compose): Release通知の env 2件を bot へ配線する (#901)",
+            "url": "https://github.com/ivRooom/Herta/pull/902",
+            "occurred_at": "2026-11-14T13:07:01Z"
+          }
+        ],
+        "identity": "compose"
       }
     ]
   }
