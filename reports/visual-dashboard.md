@@ -1,6 +1,6 @@
 # Writing Analytics — Decision Dashboard
 
-> Analytics as of: 2026-12-23 · Freshness as of: 2026-12-23 · Derived from Repository metadata / publication registry / stored metric snapshots
+> Analytics as of: 2026-12-24 · Freshness as of: 2026-12-24 · Derived from Repository metadata / publication registry / stored metric snapshots
 
 ## まず見る
 
@@ -10,19 +10,19 @@
 | Pipeline | Draft **1** / Review **0** |
 | Last published | **2026-09-15** |
 | Source freshness | Initial verification **5** / Verified **3** |
-| Metric snapshots | **116** / observed span **118d** |
+| Metric snapshots | **117** / observed span **119d** |
 | Data Quality | **3件 — 下のData Qualityを確認** |
 | Pipeline-only coverage gaps | **3** |
-| GitHub → Writing Funnel | Themes **100** / Events **263** |
+| GitHub → Writing Funnel | Themes **102** / Events **275** |
 | 次の記事候補 | [技術記事を書いていたら、「コードの外側」の方が気になってきた](../articles/draft/260827-engineer-thinking-place/article.md) (`draft`) |
 
 ### 今の判断
 
-- GitHub実装の未記事化evidence **263件** を、明示scopeで **100 themes** に整理しています。先頭theme: `ivRooom/Herta` / v1.1.0（1 events、代表: v1.1.0）。
+- GitHub実装の未記事化evidence **275件** を、明示scopeで **102 themes** に整理しています。先頭theme: `ivRooom/Herta` / v1.1.0（1 events、代表: v1.1.0）。
 - Published記事 **5件** はinitial verification未記録です。過去の確認日は推測せず、次回実確認時に `verified_at` を記録します。
 - 7日Trendを実データだけで分析できる状態です。
 - Data Quality findingが **3件** あります。記事追加より先に、必要ならmetadata整備対象として確認できます。
-- 次記事候補の主な根拠: `communication`, `domains:developer-productivity (117d since last post)`, `technologies:GitHub (121d since last post)`
+- 次記事候補の主な根拠: `communication`, `domains:developer-productivity (118d since last post)`, `technologies:GitHub (122d since last post)`
 
 ## Editorial Pipeline
 
@@ -37,7 +37,7 @@ draft / reviewにはあるが、公開済みPortfolioではまだ示せていな
 
 ## GitHub → Writing Funnel
 
-> GitHub snapshot as of: **2026-12-23**
+> GitHub snapshot as of: **2026-12-24**
 
 最近のpublic Repository実装を、明示的なConventional Commit scopeだけでtheme groupingして表示します。scopeが無いeventは無理にまとめません。tracked evidenceを含む監査用全件はContent Opportunities / Data Martで確認します。意味的な重複や重要度は推測しません。
 
@@ -45,24 +45,24 @@ draft / reviewにはあるが、公開済みPortfolioではまだ示せていな
 | --- | --- | ---: | --- | --- |
 | `ivRooom/Herta` | release | **1** | [v1.1.0](https://github.com/ivRooom/Herta/releases/tag/v1.1.0) | 2026-11-27 |
 | `ivRooom/Herta` | release | **1** | [v1.0.0](https://github.com/ivRooom/Herta/releases/tag/v1.0.0) | 2026-11-22 |
-| `ivRooom/Herta` | scope `bot` | **81** | [feat(bot): /valorant login に連携方法の選択画面を追加する (#1227)](https://github.com/ivRooom/Herta/pull/1228) | 2026-12-23 |
+| `ivRooom/Herta` | scope `bot` | **84** | [feat(bot): /valorant store をデイリーストア表示にし daily を廃止する (#1243)](https://github.com/ivRooom/Herta/pull/1244) | 2026-12-24 |
 | `ivRooom/Herta` | scope `studio` | **22** | [feat(studio): コミュニティ統計 read API に契約 v9（overview activity の onlineRanking）を追加する (#1107)](https://github.com/ivRooom/Herta/pull/1109) | 2026-11-30 |
 | `ivRooom/Herta` | scope `valorant` | **11** | [feat(valorant): /valorant ranking サブコマンドを追加する (S10-25)](https://github.com/ivRooom/Herta/pull/1201) | 2026-12-21 |
 | `ivRooom/Herta` | scope `worker` | **9** | [feat(worker): アチーブメント通知の下限 none で全ランクを Web 行きにする (#1110)](https://github.com/ivRooom/Herta/pull/1112) | 2026-12-01 |
 | `ivRooom/Herta` | scope `daily-bonus` | **8** | [fix(daily-bonus): 受取失敗 (unavailable) の理由を保持してログ・台帳に残す (#1056)](https://github.com/ivRooom/Herta/pull/1057) | 2026-11-27 |
-| `ivRooom/Herta` | scope `x-embed` | **6** | [feat(x-embed): 後で通知（リマインド）を追加 (S7 #1205)](https://github.com/ivRooom/Herta/pull/1220) | 2026-12-21 |
+| `ivRooom/Herta` | scope `x-embed` | **7** | [feat(x-embed): S3 ポータル「あとで見る」保存ボタンを追加 (ivrm-web #3231)](https://github.com/ivRooom/Herta/pull/1234) | 2026-12-23 |
 | `ivRooom/Herta` | scope `community` | **5** | [feat(community): 契約v12 (曜日別VC・曜日×時間帯・時間帯VC) とVC時間帯の収集を追加する (#1144)](https://github.com/ivRooom/Herta/pull/1145) | 2026-12-14 |
+| `mizzz-ivr/ivmz-home` | scope `home` | **4** | [feat(home): KVのアバターをXアイコンに差し替え](https://github.com/mizzz-ivr/ivmz-home/pull/241) | 2026-12-23 |
 | `ivRooom/Herta` | scope `hoyolab` | **4** | [feat(hoyolab): /hoyolab-checkin 結果に前回受け取りを表示する (#1191)](https://github.com/ivRooom/Herta/pull/1192) | 2026-12-19 |
 | `mizzz-ivr/ivmz-home` | scope `scene` | **4** | [fix(scene): SPECIMEN LAYER 03/04 の札をカード下へ移し分解途中の欠けを解消する (#231)](https://github.com/mizzz-ivr/ivmz-home/pull/236) | 2026-12-16 |
-| `ivRooom/Herta` | scope `compose` | **4** | [fix(compose): bot に HERTA_SUBMIT_BOT_SECRET を配線する (ivrm-web #2600 G3)](https://github.com/ivRooom/Herta/pull/1141) | 2026-12-13 |
 
-Raw untracked evidence **263件** → deterministic theme **100件**。Compression: **2.63x**。
+Raw untracked evidence **275件** → deterministic theme **102件**。Compression: **2.7x**。
 
 Grouping: `release`は独立theme、`feat(scope)` / `fix(scope)`等は同一Repository内の明示scopeでgrouping、scope無しはsingleton。AI semantic clustering / significance scoreは使いません。
 
 ## Source Freshness
 
-> Freshness as of: **2026-12-23**
+> Freshness as of: **2026-12-24**
 
 技術的事実を最後に再確認した記録です。未記録の記事へ過去日付を推測して補完しません。現段階では任意のstale thresholdも置かず、initial verificationと経過日数をそのまま表示します。
 
@@ -73,9 +73,9 @@ Grouping: `release`は独立theme、`feat(scope)` / `fix(scope)`等は同一Repo
 | [GitHubプロフィールをライブな開発ダッシュボードにしてみた](../articles/published/github-profile-live-dashboard/article.md) | Needs initial verification | - | - | 0 |
 | [完成したと思ったコードが、PRを開いたら完成じゃなくなった](../articles/personal-dev-pr-ci.md) | Needs initial verification | - | - | 0 |
 | [生成AIをAPI呼び出しで終わらせない — Secret・Quota・Kill Switchを分けるAI Runtime設計](../articles/ai-runtime-safety-boundary.md) | Needs initial verification | - | - | 0 |
-| [自作GitHubプロフィールWidgetをStandalone OSSとして配布してみた](../articles/published/profile-signal-github-action/article.md) | Verified | 2026-08-28 | 117d | 0 |
-| [GitHub Actionsの無料枠が尽きたので、AWSにセルフホストのGraviton runnerを立てた](../articles/published/260831-selfhosted-graviton-runner/article.md) | Verified | 2026-09-04 | 110d | 2 |
-| [CI runnerを0台にしたかっただけなのに、2GBの壁とTerraformの「正解」にぶつかった](../articles/published/260831-runner-scale-to-zero-design/article.md) | Verified | 2026-09-15 | 99d | 3 |
+| [自作GitHubプロフィールWidgetをStandalone OSSとして配布してみた](../articles/published/profile-signal-github-action/article.md) | Verified | 2026-08-28 | 118d | 0 |
+| [GitHub Actionsの無料枠が尽きたので、AWSにセルフホストのGraviton runnerを立てた](../articles/published/260831-selfhosted-graviton-runner/article.md) | Verified | 2026-09-04 | 111d | 2 |
+| [CI runnerを0台にしたかっただけなのに、2GBの壁とTerraformの「正解」にぶつかった](../articles/published/260831-runner-scale-to-zero-design/article.md) | Verified | 2026-09-15 | 100d | 3 |
 
 ## Portfolio Coverage
 
@@ -104,18 +104,18 @@ reaction chartはlikes / stocks / bookmarks / commentsのみを描画します�
 | [生成AIをAPI呼び出しで終わらせない — Secret・Quota・Kill Switchを分けるAI Runtime設計](https://zenn.dev/mizzz-ivr/articles/ai-runtime-safety-boundary) | zenn | metrics error |
 | [完成したと思ったコードが、PRを開いたら完成じゃなくなった](https://zenn.dev/mizzz/articles/personal-dev-pr-ci) | zenn | likes 1 · bookmarks 0 · comments 0 · page_views unavailable |
 | [CI runnerを0台にしたかっただけなのに、2GBの壁とTerraformの「正解」にぶつかった](https://qiita.com/mizzz-ivr/items/a9f22a303c22b774963c) | qiita | likes 0 · stocks 0 · comments 0 · page_views 405 |
-| [GitHub Actionsの無料枠が尽きたので、AWSにセルフホストのGraviton runnerを立てた](https://qiita.com/mizzz-ivr/items/e4c663c7f5d3f82fd0a9) | qiita | likes 0 · stocks 0 · comments 0 · page_views 424 |
-| [GitHubプロフィールREADMEに「今日の開発活動」を自動表示してみた](https://qiita.com/mizzz-ivr/items/73bd3a3874aa8adacc1a) | qiita | likes 0 · stocks 2 · comments 0 · page_views 388 |
+| [GitHub Actionsの無料枠が尽きたので、AWSにセルフホストのGraviton runnerを立てた](https://qiita.com/mizzz-ivr/items/e4c663c7f5d3f82fd0a9) | qiita | likes 0 · stocks 0 · comments 0 · page_views 428 |
+| [GitHubプロフィールREADMEに「今日の開発活動」を自動表示してみた](https://qiita.com/mizzz-ivr/items/73bd3a3874aa8adacc1a) | qiita | likes 0 · stocks 2 · comments 0 · page_views 393 |
 | [GitHubプロフィールをライブな開発ダッシュボードにしてみた](https://qiita.com/mizzz-ivr/items/b5cc51f17c9d9e69f630) | qiita | likes 0 · stocks 0 · comments 0 · page_views 346 |
 | [自作GitHubプロフィールWidgetをStandalone OSSとして配布してみた](https://qiita.com/mizzz-ivr/items/f20a2d58f623097a5904) | qiita | likes 1 · stocks 1 · comments 0 · page_views 487 |
-| [AI開発エージェントを「Repository is the Source of Truth」で動かしたら個人開発がかなり変わった話](https://qiita.com/mizzz-ivr/items/44cd3077d732eea1bf6e) | qiita | likes 0 · stocks 0 · comments 0 · page_views 574 |
+| [AI開発エージェントを「Repository is the Source of Truth」で動かしたら個人開発がかなり変わった話](https://qiita.com/mizzz-ivr/items/44cd3077d732eea1bf6e) | qiita | likes 0 · stocks 0 · comments 0 · page_views 576 |
 
 ## Trend Readiness
 
-- Snapshot count: **116**
+- Snapshot count: **117**
 - First snapshot: **2026-08-27**
-- Latest snapshot: **2026-12-23**
-- Observed span: **118 days**
+- Latest snapshot: **2026-12-24**
+- Observed span: **119 days**
 
 | Window | Status |
 | --- | --- |

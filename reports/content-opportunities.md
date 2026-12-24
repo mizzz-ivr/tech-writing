@@ -1,6 +1,6 @@
 # Content Gap / Next Article Opportunities
 
-> As of: 2026-12-23
+> As of: 2026-12-24
 
 Repository metadataから再生成するderived reportです。本文やbacklog自由文から技術分類を推測せず、明示されたmetadataだけを使います。
 
@@ -27,76 +27,76 @@ external reactionは4番目の補助情報で、反応が良いテーマだけ�
 
 | Value | Published | Last published | Age | 30d | 90d | 365d |
 | --- | ---: | --- | ---: | :---: | :---: | :---: |
-| 個人開発 | 4 | 2026-09-08 | 106d | — | — | ✓ |
-| ci | 3 | 2026-09-15 | 99d | — | — | ✓ |
-| GitHub | 3 | 2026-08-28 | 117d | — | — | ✓ |
-| GitHubActions | 3 | 2026-08-28 | 117d | — | — | ✓ |
-| Python | 3 | 2026-08-28 | 117d | — | — | ✓ |
-| aws | 2 | 2026-09-15 | 99d | — | — | ✓ |
-| github | 2 | 2026-09-08 | 106d | — | — | ✓ |
-| github-actions | 2 | 2026-09-15 | 99d | — | — | ✓ |
-| GitHubAPI | 2 | 2026-08-27 | 118d | — | — | ✓ |
-| individual-development | 2 | 2026-09-04 | 110d | — | — | ✓ |
-| self-hosted-runner | 2 | 2026-09-15 | 99d | — | — | ✓ |
-| 生成ai | 2 | 2026-09-08 | 106d | — | — | ✓ |
-| ai-development | 1 | 2026-08-24 | 121d | — | — | ✓ |
-| architecture | 1 | 2026-08-27 | 118d | — | — | ✓ |
-| githubactions | 1 | 2026-09-08 | 106d | — | — | ✓ |
-| openai | 1 | 2026-08-27 | 118d | — | — | ✓ |
-| OSS | 1 | 2026-08-28 | 117d | — | — | ✓ |
-| security | 1 | 2026-08-27 | 118d | — | — | ✓ |
-| terraform | 1 | 2026-09-15 | 99d | — | — | ✓ |
-| typescript | 1 | 2026-08-27 | 118d | — | — | ✓ |
+| 個人開発 | 4 | 2026-09-08 | 107d | — | — | ✓ |
+| ci | 3 | 2026-09-15 | 100d | — | — | ✓ |
+| GitHub | 3 | 2026-08-28 | 118d | — | — | ✓ |
+| GitHubActions | 3 | 2026-08-28 | 118d | — | — | ✓ |
+| Python | 3 | 2026-08-28 | 118d | — | — | ✓ |
+| aws | 2 | 2026-09-15 | 100d | — | — | ✓ |
+| github | 2 | 2026-09-08 | 107d | — | — | ✓ |
+| github-actions | 2 | 2026-09-15 | 100d | — | — | ✓ |
+| GitHubAPI | 2 | 2026-08-27 | 119d | — | — | ✓ |
+| individual-development | 2 | 2026-09-04 | 111d | — | — | ✓ |
+| self-hosted-runner | 2 | 2026-09-15 | 100d | — | — | ✓ |
+| 生成ai | 2 | 2026-09-08 | 107d | — | — | ✓ |
+| ai-development | 1 | 2026-08-24 | 122d | — | — | ✓ |
+| architecture | 1 | 2026-08-27 | 119d | — | — | ✓ |
+| githubactions | 1 | 2026-09-08 | 107d | — | — | ✓ |
+| openai | 1 | 2026-08-27 | 119d | — | — | ✓ |
+| OSS | 1 | 2026-08-28 | 118d | — | — | ✓ |
+| security | 1 | 2026-08-27 | 119d | — | — | ✓ |
+| terraform | 1 | 2026-09-15 | 100d | — | — | ✓ |
+| typescript | 1 | 2026-08-27 | 119d | — | — | ✓ |
 
 ### domains
 
 | Value | Published | Last published | Age | 30d | 90d | 365d |
 | --- | ---: | --- | ---: | :---: | :---: | :---: |
-| devops | 5 | 2026-09-15 | 99d | — | — | ✓ |
-| developer-productivity | 4 | 2026-08-28 | 117d | — | — | ✓ |
-| ai | 2 | 2026-08-27 | 118d | — | — | ✓ |
-| infra | 2 | 2026-09-15 | 99d | — | — | ✓ |
+| devops | 5 | 2026-09-15 | 100d | — | — | ✓ |
+| developer-productivity | 4 | 2026-08-28 | 118d | — | — | ✓ |
+| ai | 2 | 2026-08-27 | 119d | — | — | ✓ |
+| infra | 2 | 2026-09-15 | 100d | — | — | ✓ |
 
 ### languages
 
 | Value | Published | Last published | Age | 30d | 90d | 365d |
 | --- | ---: | --- | ---: | :---: | :---: | :---: |
-| Python | 3 | 2026-08-28 | 117d | — | — | ✓ |
-| TypeScript | 1 | 2026-08-27 | 118d | — | — | ✓ |
+| Python | 3 | 2026-08-28 | 118d | — | — | ✓ |
+| TypeScript | 1 | 2026-08-27 | 119d | — | — | ✓ |
 
 ### technologies
 
 | Value | Published | Last published | Age | 30d | 90d | 365d |
 | --- | ---: | --- | ---: | :---: | :---: | :---: |
-| GitHub Actions | 6 | 2026-09-15 | 99d | — | — | ✓ |
-| AWS EC2 | 2 | 2026-09-15 | 99d | — | — | ✓ |
-| GitHub API | 2 | 2026-08-27 | 118d | — | — | ✓ |
-| Terraform | 2 | 2026-09-15 | 99d | — | — | ✓ |
-| Amazon Linux 2023 | 1 | 2026-09-04 | 110d | — | — | ✓ |
-| AWS Graviton | 1 | 2026-09-04 | 110d | — | — | ✓ |
-| AWS Lambda | 1 | 2026-09-15 | 99d | — | — | ✓ |
-| GitHub | 1 | 2026-08-24 | 121d | — | — | ✓ |
-| GitHub Events API | 1 | 2026-08-27 | 118d | — | — | ✓ |
-| GitHub Issues | 1 | 2026-08-24 | 121d | — | — | ✓ |
-| GitHub Pull Requests | 1 | 2026-08-24 | 121d | — | — | ✓ |
-| GitHub Releases | 1 | 2026-08-28 | 117d | — | — | ✓ |
-| GitHub Search API | 1 | 2026-08-26 | 119d | — | — | ✓ |
-| github-aws-runners | 1 | 2026-09-15 | 99d | — | — | ✓ |
-| OpenAI API | 1 | 2026-08-27 | 118d | — | — | ✓ |
+| GitHub Actions | 6 | 2026-09-15 | 100d | — | — | ✓ |
+| AWS EC2 | 2 | 2026-09-15 | 100d | — | — | ✓ |
+| GitHub API | 2 | 2026-08-27 | 119d | — | — | ✓ |
+| Terraform | 2 | 2026-09-15 | 100d | — | — | ✓ |
+| Amazon Linux 2023 | 1 | 2026-09-04 | 111d | — | — | ✓ |
+| AWS Graviton | 1 | 2026-09-04 | 111d | — | — | ✓ |
+| AWS Lambda | 1 | 2026-09-15 | 100d | — | — | ✓ |
+| GitHub | 1 | 2026-08-24 | 122d | — | — | ✓ |
+| GitHub Events API | 1 | 2026-08-27 | 119d | — | — | ✓ |
+| GitHub Issues | 1 | 2026-08-24 | 122d | — | — | ✓ |
+| GitHub Pull Requests | 1 | 2026-08-24 | 122d | — | — | ✓ |
+| GitHub Releases | 1 | 2026-08-28 | 118d | — | — | ✓ |
+| GitHub Search API | 1 | 2026-08-26 | 120d | — | — | ✓ |
+| github-aws-runners | 1 | 2026-09-15 | 100d | — | — | ✓ |
+| OpenAI API | 1 | 2026-08-27 | 119d | — | — | ✓ |
 
 ### portfolio_signals
 
 | Value | Published | Last published | Age | 30d | 90d | 365d |
 | --- | ---: | --- | ---: | :---: | :---: | :---: |
-| architecture | 4 | 2026-09-15 | 99d | — | — | ✓ |
-| automation | 4 | 2026-09-04 | 110d | — | — | ✓ |
-| infrastructure | 2 | 2026-09-15 | 99d | — | — | ✓ |
-| ai-assisted-development | 1 | 2026-08-24 | 121d | — | — | ✓ |
-| ci | 1 | 2026-09-04 | 110d | — | — | ✓ |
-| ci-cd | 1 | 2026-08-26 | 119d | — | — | ✓ |
-| cost-optimization | 1 | 2026-09-15 | 99d | — | — | ✓ |
-| development-process | 1 | 2026-08-24 | 121d | — | — | ✓ |
-| oss | 1 | 2026-08-28 | 117d | — | — | ✓ |
+| architecture | 4 | 2026-09-15 | 100d | — | — | ✓ |
+| automation | 4 | 2026-09-04 | 111d | — | — | ✓ |
+| infrastructure | 2 | 2026-09-15 | 100d | — | — | ✓ |
+| ai-assisted-development | 1 | 2026-08-24 | 122d | — | — | ✓ |
+| ci | 1 | 2026-09-04 | 111d | — | — | ✓ |
+| ci-cd | 1 | 2026-08-26 | 120d | — | — | ✓ |
+| cost-optimization | 1 | 2026-09-15 | 100d | — | — | ✓ |
+| development-process | 1 | 2026-08-24 | 122d | — | — | ✓ |
+| oss | 1 | 2026-08-28 | 118d | — | — | ✓ |
 
 ## Pipeline-only Coverage Gaps
 
@@ -112,7 +112,7 @@ draft / reviewには存在するが、公開済み記事ではまだ示せてい
 - Status: `draft`
 - Portfolio gap: `communication`
 - Implementation evidence: `mizzz-ivr/tech-writing`
-- Coverage gap / recency: domains:developer-productivity (117d since last post); technologies:GitHub (121d since last post)
+- Coverage gap / recency: domains:developer-productivity (118d since last post); technologies:GitHub (122d since last post)
 - Related positive-reaction context: 2 published article(s)
 
 ## Backlog Hygiene / Overlap
@@ -154,26 +154,26 @@ backlog自由文にはclassificationを自動付与せず、タイトル類似�
 
 configured public repositoryのstored GitHub snapshotから、まだarticle/backlog titleと明示的に重複しない実装evidenceを可視化します。title overlap以外の意味的重複や重要度は推測しません。
 
-- Snapshot: **2026-12-23**
+- Snapshot: **2026-12-24**
 - Monitored repositories: **5**
-- Evidence rows: **263**
-- Untracked evidence: **263**
+- Evidence rows: **275**
+- Untracked evidence: **275**
 - Tracked by explicit title overlap: **0**
 
 | Repository | Kind | Evidence | Date | Tracking |
 | --- | --- | --- | --- | --- |
 | `ivRooom/Herta` | `release` | [v1.1.0](https://github.com/ivRooom/Herta/releases/tag/v1.1.0) | 2026-11-27 | untracked |
 | `ivRooom/Herta` | `release` | [v1.0.0](https://github.com/ivRooom/Herta/releases/tag/v1.0.0) | 2026-11-22 | untracked |
-| `ivRooom/Herta` | `pull_request` | [feat(bot): /valorant login に連携方法の選択画面を追加する (#1227)](https://github.com/ivRooom/Herta/pull/1228) | 2026-12-23 | untracked |
-| `ivRooom/Herta` | `pull_request` | [Revert: ゲームプレイ時間の idle 区間除外（#1224）を取りやめる](https://github.com/ivRooom/Herta/pull/1226) | 2026-12-23 | untracked |
-| `ivRooom/Herta` | `pull_request` | [feat(bot): /game gacha-import でスタレ保存キー再実行に対応 (S-A3 #1221)](https://github.com/ivRooom/Herta/pull/1222) | 2026-12-22 | untracked |
-| `ivRooom/Herta` | `pull_request` | [feat(bot): /valorant login（Riotモバイルでログイン）を追加する (S10-26, #1203)](https://github.com/ivRooom/Herta/pull/1225) | 2026-12-22 | untracked |
-| `ivRooom/Herta` | `pull_request` | [ゲームプレイ時間の算出で Discord 離席中（idle）区間を除外する（#1223）](https://github.com/ivRooom/Herta/pull/1224) | 2026-12-22 | untracked |
-| `ivRooom/Herta` | `pull_request` | [feat(senryu-detection): 検出コア (S1) を追加する](https://github.com/ivRooom/Herta/pull/1219) | 2026-12-21 | untracked |
-| `ivRooom/Herta` | `pull_request` | [feat(x-embed): 後で通知（リマインド）を追加 (S7 #1205)](https://github.com/ivRooom/Herta/pull/1220) | 2026-12-21 | untracked |
-| `ivRooom/Herta` | `pull_request` | [feat(bot): /valorant ranking の指標選択肢を5指標＋プレーン名に追随する (S10-27) (#1211)](https://github.com/ivRooom/Herta/pull/1213) | 2026-12-21 | untracked |
-| `ivRooom/Herta` | `pull_request` | [feat(x-embed): S5a Booth リンク展開対応 (#1207)](https://github.com/ivRooom/Herta/pull/1212) | 2026-12-21 | untracked |
-| `ivRooom/Herta` | `pull_request` | [fix(deploy): profile music を常時有効化し lavalink / yt-cipher を通常デプロイ対象にする (#1197)](https://github.com/ivRooom/Herta/pull/1198) | 2026-12-21 | untracked |
+| `ivRooom/Herta` | `pull_request` | [feat(bot): /valorant store をデイリーストア表示にし daily を廃止する (#1243)](https://github.com/ivRooom/Herta/pull/1244) | 2026-12-24 | untracked |
+| `ivRooom/Herta` | `pull_request` | [feat(bot): ストア通知の投稿ワーカーと /valorant notify を追加する (#1202)](https://github.com/ivRooom/Herta/pull/1247) | 2026-12-24 | untracked |
+| `ivRooom/Herta` | `pull_request` | [feat(senryu-detection): Discord プラグイン統合 (S2) を追加する (#1216)](https://github.com/ivRooom/Herta/pull/1233) | 2026-12-24 | untracked |
+| `ivRooom/Herta` | `pull_request` | [feat(api): 外部ゲームセッション基盤 (S1 #1245)](https://github.com/ivRooom/Herta/pull/1249) | 2026-12-24 | untracked |
+| `ivRooom/Herta` | `pull_request` | [feat(api): Admin向け moderation API を追加 (S4, ivrm-web #3274)](https://github.com/ivRooom/Herta/pull/1242) | 2026-12-24 | untracked |
+| `ivRooom/Herta` | `pull_request` | [feat(moderation): 違反点数（累積スコア＋閾値処置）を追加 (S3 #1237)](https://github.com/ivRooom/Herta/pull/1248) | 2026-12-24 | untracked |
+| `ivRooom/Herta` | `pull_request` | [feat(moderation): スパム画像の知覚ハッシュ検知＋既知ハッシュ登録簿 (S2 #1236)](https://github.com/ivRooom/Herta/pull/1246) | 2026-12-23 | untracked |
+| `mizzz-ivr/ivmz-home` | `pull_request` | [feat(home): KVのアバターをXアイコンに差し替え](https://github.com/mizzz-ivr/ivmz-home/pull/241) | 2026-12-23 | untracked |
+| `ivRooom/Herta` | `pull_request` | [feat(moderation): Safe Browsingによる悪性URL検知を追加する (S1 #1235)](https://github.com/ivRooom/Herta/pull/1239) | 2026-12-23 | untracked |
+| `mizzz-ivr/ivmz-home` | `pull_request` | [feat(home): ガラスの動きと作品への到着を仕上げる v4 (#238)](https://github.com/mizzz-ivr/ivmz-home/pull/240) | 2026-12-23 | untracked |
 
 Priorityは `release` → `pull_request` → labeled `issue` → recency の明示ルールです。単一のAI significance scoreは作りません。
 
