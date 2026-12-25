@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "overview": {
     "tracked_articles": 9,
     "published_articles": 8,
@@ -12,8 +12,8 @@
     "pipeline_only_coverage_gaps": 3,
     "freshness_needs_initial_verification": 5,
     "backlog_items": 48,
-    "github_untracked_evidence": 275,
-    "github_untracked_themes": 102
+    "github_untracked_evidence": 281,
+    "github_untracked_themes": 103
   },
   "pipeline": {
     "draft": 1,
@@ -22,10 +22,10 @@
     "archived": 0
   },
   "trend_readiness": {
-    "snapshot_count": 117,
+    "snapshot_count": 118,
     "first_snapshot_at": "2026-08-27",
-    "last_snapshot_at": "2026-12-24",
-    "observed_span_days": 119,
+    "last_snapshot_at": "2026-12-25",
+    "observed_span_days": 120,
     "windows": {
       "7": true,
       "30": true,
@@ -33,11 +33,11 @@
     }
   },
   "freshness": {
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-25",
     "published_articles": 8,
     "verified_articles": 3,
     "needs_initial_verification": 5,
-    "oldest_verification_age_days": 118,
+    "oldest_verification_age_days": 119,
     "articles": [
       {
         "slug": "repository-is-source-of-truth",
@@ -90,7 +90,7 @@
         "path": "articles/published/profile-signal-github-action/article.md",
         "status": "verified",
         "verified_at": "2026-08-28",
-        "days_since_verified": 118,
+        "days_since_verified": 119,
         "source_ref_count": 0
       },
       {
@@ -99,7 +99,7 @@
         "path": "articles/published/260831-selfhosted-graviton-runner/article.md",
         "status": "verified",
         "verified_at": "2026-09-04",
-        "days_since_verified": 111,
+        "days_since_verified": 112,
         "source_ref_count": 2
       },
       {
@@ -108,7 +108,7 @@
         "path": "articles/published/260831-runner-scale-to-zero-design/article.md",
         "status": "verified",
         "verified_at": "2026-09-15",
-        "days_since_verified": 100,
+        "days_since_verified": 101,
         "source_ref_count": 3
       }
     ]
@@ -120,7 +120,7 @@
           "value": "個人開発",
           "published_count": 4,
           "last_published_at": "2026-09-08",
-          "days_since_last": 107,
+          "days_since_last": 108,
           "windows": {
             "30": false,
             "90": false,
@@ -131,7 +131,7 @@
           "value": "ci",
           "published_count": 3,
           "last_published_at": "2026-09-15",
-          "days_since_last": 100,
+          "days_since_last": 101,
           "windows": {
             "30": false,
             "90": false,
@@ -142,7 +142,7 @@
           "value": "GitHub",
           "published_count": 3,
           "last_published_at": "2026-08-28",
-          "days_since_last": 118,
+          "days_since_last": 119,
           "windows": {
             "30": false,
             "90": false,
@@ -153,7 +153,7 @@
           "value": "GitHubActions",
           "published_count": 3,
           "last_published_at": "2026-08-28",
-          "days_since_last": 118,
+          "days_since_last": 119,
           "windows": {
             "30": false,
             "90": false,
@@ -164,7 +164,7 @@
           "value": "Python",
           "published_count": 3,
           "last_published_at": "2026-08-28",
-          "days_since_last": 118,
+          "days_since_last": 119,
           "windows": {
             "30": false,
             "90": false,
@@ -175,7 +175,7 @@
           "value": "aws",
           "published_count": 2,
           "last_published_at": "2026-09-15",
-          "days_since_last": 100,
+          "days_since_last": 101,
           "windows": {
             "30": false,
             "90": false,
@@ -186,7 +186,7 @@
           "value": "github",
           "published_count": 2,
           "last_published_at": "2026-09-08",
-          "days_since_last": 107,
+          "days_since_last": 108,
           "windows": {
             "30": false,
             "90": false,
@@ -197,7 +197,7 @@
           "value": "github-actions",
           "published_count": 2,
           "last_published_at": "2026-09-15",
-          "days_since_last": 100,
+          "days_since_last": 101,
           "windows": {
             "30": false,
             "90": false,
@@ -208,7 +208,7 @@
           "value": "GitHubAPI",
           "published_count": 2,
           "last_published_at": "2026-08-27",
-          "days_since_last": 119,
+          "days_since_last": 120,
           "windows": {
             "30": false,
             "90": false,
@@ -219,7 +219,7 @@
           "value": "individual-development",
           "published_count": 2,
           "last_published_at": "2026-09-04",
-          "days_since_last": 111,
+          "days_since_last": 112,
           "windows": {
             "30": false,
             "90": false,
@@ -230,7 +230,7 @@
           "value": "self-hosted-runner",
           "published_count": 2,
           "last_published_at": "2026-09-15",
-          "days_since_last": 100,
+          "days_since_last": 101,
           "windows": {
             "30": false,
             "90": false,
@@ -241,7 +241,7 @@
           "value": "生成ai",
           "published_count": 2,
           "last_published_at": "2026-09-08",
-          "days_since_last": 107,
+          "days_since_last": 108,
           "windows": {
             "30": false,
             "90": false,
@@ -252,7 +252,7 @@
           "value": "ai-development",
           "published_count": 1,
           "last_published_at": "2026-08-24",
-          "days_since_last": 122,
+          "days_since_last": 123,
           "windows": {
             "30": false,
             "90": false,
@@ -263,7 +263,7 @@
           "value": "architecture",
           "published_count": 1,
           "last_published_at": "2026-08-27",
-          "days_since_last": 119,
+          "days_since_last": 120,
           "windows": {
             "30": false,
             "90": false,
@@ -274,7 +274,7 @@
           "value": "githubactions",
           "published_count": 1,
           "last_published_at": "2026-09-08",
-          "days_since_last": 107,
+          "days_since_last": 108,
           "windows": {
             "30": false,
             "90": false,
@@ -285,7 +285,7 @@
           "value": "openai",
           "published_count": 1,
           "last_published_at": "2026-08-27",
-          "days_since_last": 119,
+          "days_since_last": 120,
           "windows": {
             "30": false,
             "90": false,
@@ -296,7 +296,7 @@
           "value": "OSS",
           "published_count": 1,
           "last_published_at": "2026-08-28",
-          "days_since_last": 118,
+          "days_since_last": 119,
           "windows": {
             "30": false,
             "90": false,
@@ -307,7 +307,7 @@
           "value": "security",
           "published_count": 1,
           "last_published_at": "2026-08-27",
-          "days_since_last": 119,
+          "days_since_last": 120,
           "windows": {
             "30": false,
             "90": false,
@@ -318,7 +318,7 @@
           "value": "terraform",
           "published_count": 1,
           "last_published_at": "2026-09-15",
-          "days_since_last": 100,
+          "days_since_last": 101,
           "windows": {
             "30": false,
             "90": false,
@@ -329,7 +329,7 @@
           "value": "typescript",
           "published_count": 1,
           "last_published_at": "2026-08-27",
-          "days_since_last": 119,
+          "days_since_last": 120,
           "windows": {
             "30": false,
             "90": false,
@@ -349,7 +349,7 @@
           "value": "devops",
           "published_count": 5,
           "last_published_at": "2026-09-15",
-          "days_since_last": 100,
+          "days_since_last": 101,
           "windows": {
             "30": false,
             "90": false,
@@ -360,7 +360,7 @@
           "value": "developer-productivity",
           "published_count": 4,
           "last_published_at": "2026-08-28",
-          "days_since_last": 118,
+          "days_since_last": 119,
           "windows": {
             "30": false,
             "90": false,
@@ -371,7 +371,7 @@
           "value": "ai",
           "published_count": 2,
           "last_published_at": "2026-08-27",
-          "days_since_last": 119,
+          "days_since_last": 120,
           "windows": {
             "30": false,
             "90": false,
@@ -382,7 +382,7 @@
           "value": "infra",
           "published_count": 2,
           "last_published_at": "2026-09-15",
-          "days_since_last": 100,
+          "days_since_last": 101,
           "windows": {
             "30": false,
             "90": false,
@@ -399,7 +399,7 @@
           "value": "Python",
           "published_count": 3,
           "last_published_at": "2026-08-28",
-          "days_since_last": 118,
+          "days_since_last": 119,
           "windows": {
             "30": false,
             "90": false,
@@ -410,7 +410,7 @@
           "value": "TypeScript",
           "published_count": 1,
           "last_published_at": "2026-08-27",
-          "days_since_last": 119,
+          "days_since_last": 120,
           "windows": {
             "30": false,
             "90": false,
@@ -427,7 +427,7 @@
           "value": "GitHub Actions",
           "published_count": 6,
           "last_published_at": "2026-09-15",
-          "days_since_last": 100,
+          "days_since_last": 101,
           "windows": {
             "30": false,
             "90": false,
@@ -438,7 +438,7 @@
           "value": "AWS EC2",
           "published_count": 2,
           "last_published_at": "2026-09-15",
-          "days_since_last": 100,
+          "days_since_last": 101,
           "windows": {
             "30": false,
             "90": false,
@@ -449,7 +449,7 @@
           "value": "GitHub API",
           "published_count": 2,
           "last_published_at": "2026-08-27",
-          "days_since_last": 119,
+          "days_since_last": 120,
           "windows": {
             "30": false,
             "90": false,
@@ -460,7 +460,7 @@
           "value": "Terraform",
           "published_count": 2,
           "last_published_at": "2026-09-15",
-          "days_since_last": 100,
+          "days_since_last": 101,
           "windows": {
             "30": false,
             "90": false,
@@ -471,7 +471,7 @@
           "value": "Amazon Linux 2023",
           "published_count": 1,
           "last_published_at": "2026-09-04",
-          "days_since_last": 111,
+          "days_since_last": 112,
           "windows": {
             "30": false,
             "90": false,
@@ -482,7 +482,7 @@
           "value": "AWS Graviton",
           "published_count": 1,
           "last_published_at": "2026-09-04",
-          "days_since_last": 111,
+          "days_since_last": 112,
           "windows": {
             "30": false,
             "90": false,
@@ -493,7 +493,7 @@
           "value": "AWS Lambda",
           "published_count": 1,
           "last_published_at": "2026-09-15",
-          "days_since_last": 100,
+          "days_since_last": 101,
           "windows": {
             "30": false,
             "90": false,
@@ -504,7 +504,7 @@
           "value": "GitHub",
           "published_count": 1,
           "last_published_at": "2026-08-24",
-          "days_since_last": 122,
+          "days_since_last": 123,
           "windows": {
             "30": false,
             "90": false,
@@ -515,7 +515,7 @@
           "value": "GitHub Events API",
           "published_count": 1,
           "last_published_at": "2026-08-27",
-          "days_since_last": 119,
+          "days_since_last": 120,
           "windows": {
             "30": false,
             "90": false,
@@ -526,7 +526,7 @@
           "value": "GitHub Issues",
           "published_count": 1,
           "last_published_at": "2026-08-24",
-          "days_since_last": 122,
+          "days_since_last": 123,
           "windows": {
             "30": false,
             "90": false,
@@ -537,7 +537,7 @@
           "value": "GitHub Pull Requests",
           "published_count": 1,
           "last_published_at": "2026-08-24",
-          "days_since_last": 122,
+          "days_since_last": 123,
           "windows": {
             "30": false,
             "90": false,
@@ -548,7 +548,7 @@
           "value": "GitHub Releases",
           "published_count": 1,
           "last_published_at": "2026-08-28",
-          "days_since_last": 118,
+          "days_since_last": 119,
           "windows": {
             "30": false,
             "90": false,
@@ -559,7 +559,7 @@
           "value": "GitHub Search API",
           "published_count": 1,
           "last_published_at": "2026-08-26",
-          "days_since_last": 120,
+          "days_since_last": 121,
           "windows": {
             "30": false,
             "90": false,
@@ -570,7 +570,7 @@
           "value": "github-aws-runners",
           "published_count": 1,
           "last_published_at": "2026-09-15",
-          "days_since_last": 100,
+          "days_since_last": 101,
           "windows": {
             "30": false,
             "90": false,
@@ -581,7 +581,7 @@
           "value": "OpenAI API",
           "published_count": 1,
           "last_published_at": "2026-08-27",
-          "days_since_last": 119,
+          "days_since_last": 120,
           "windows": {
             "30": false,
             "90": false,
@@ -598,7 +598,7 @@
           "value": "architecture",
           "published_count": 4,
           "last_published_at": "2026-09-15",
-          "days_since_last": 100,
+          "days_since_last": 101,
           "windows": {
             "30": false,
             "90": false,
@@ -609,7 +609,7 @@
           "value": "automation",
           "published_count": 4,
           "last_published_at": "2026-09-04",
-          "days_since_last": 111,
+          "days_since_last": 112,
           "windows": {
             "30": false,
             "90": false,
@@ -620,7 +620,7 @@
           "value": "infrastructure",
           "published_count": 2,
           "last_published_at": "2026-09-15",
-          "days_since_last": 100,
+          "days_since_last": 101,
           "windows": {
             "30": false,
             "90": false,
@@ -631,7 +631,7 @@
           "value": "ai-assisted-development",
           "published_count": 1,
           "last_published_at": "2026-08-24",
-          "days_since_last": 122,
+          "days_since_last": 123,
           "windows": {
             "30": false,
             "90": false,
@@ -642,7 +642,7 @@
           "value": "ci",
           "published_count": 1,
           "last_published_at": "2026-09-04",
-          "days_since_last": 111,
+          "days_since_last": 112,
           "windows": {
             "30": false,
             "90": false,
@@ -653,7 +653,7 @@
           "value": "ci-cd",
           "published_count": 1,
           "last_published_at": "2026-08-26",
-          "days_since_last": 120,
+          "days_since_last": 121,
           "windows": {
             "30": false,
             "90": false,
@@ -664,7 +664,7 @@
           "value": "cost-optimization",
           "published_count": 1,
           "last_published_at": "2026-09-15",
-          "days_since_last": 100,
+          "days_since_last": 101,
           "windows": {
             "30": false,
             "90": false,
@@ -675,7 +675,7 @@
           "value": "development-process",
           "published_count": 1,
           "last_published_at": "2026-08-24",
-          "days_since_last": 122,
+          "days_since_last": 123,
           "windows": {
             "30": false,
             "90": false,
@@ -686,7 +686,7 @@
           "value": "oss",
           "published_count": 1,
           "last_published_at": "2026-08-28",
-          "days_since_last": 118,
+          "days_since_last": 119,
           "windows": {
             "30": false,
             "90": false,
@@ -711,7 +711,7 @@
         "likes": 1,
         "stocks": 3,
         "comments": 0,
-        "page_views": 2635
+        "page_views": 2640
       }
     },
     "observations": [
@@ -753,7 +753,7 @@
           "likes": 0,
           "stocks": 0,
           "comments": 0,
-          "page_views": 428
+          "page_views": 430
         }
       },
       {
@@ -764,7 +764,7 @@
           "likes": 0,
           "stocks": 2,
           "comments": 0,
-          "page_views": 393
+          "page_views": 395
         }
       },
       {
@@ -797,7 +797,7 @@
           "likes": 0,
           "stocks": 0,
           "comments": 0,
-          "page_views": 576
+          "page_views": 577
         }
       }
     ],
@@ -813,10 +813,10 @@
         "communication"
       ],
       "coverage_gaps": [
-        "domains:developer-productivity (118d since last post)",
-        "technologies:GitHub (122d since last post)"
+        "domains:developer-productivity (119d since last post)",
+        "technologies:GitHub (123d since last post)"
       ],
-      "oldest_gap_age_days": 122,
+      "oldest_gap_age_days": 123,
       "source_evidence_recorded": true,
       "source_repository_count": 1,
       "related_positive_reaction_articles": 2,
@@ -1177,7 +1177,7 @@
     }
   ],
   "github_writing_funnel": {
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-25",
     "snapshot_available": true,
     "monitored_repositories": [
       "ivRooom/Herta",
@@ -1186,8 +1186,8 @@
       "mizzz-ivr/ivmz-home",
       "mizzz-ivr/mizzz-ivr"
     ],
-    "evidence_count": 275,
-    "untracked_count": 275,
+    "evidence_count": 281,
+    "untracked_count": 281,
     "tracked_count": 0,
     "candidates": [
       {
@@ -1213,6 +1213,78 @@
         "matched_source": null,
         "matched_title": null,
         "title_similarity": 0.059
+      },
+      {
+        "repository": "ivRooom/Herta",
+        "kind": "pull_request",
+        "source_id": "#1260",
+        "title": "feat(x-embed): YouTube を既定で展開対象から外す (providers.youtube 既定 OFF) (#1259)",
+        "url": "https://github.com/ivRooom/Herta/pull/1260",
+        "occurred_at": "2026-12-25T01:17:35Z",
+        "tracking_status": "untracked",
+        "matched_source": null,
+        "matched_title": null,
+        "title_similarity": 0.253
+      },
+      {
+        "repository": "ivRooom/Herta",
+        "kind": "pull_request",
+        "source_id": "#1258",
+        "title": "feat(x-embed): YouTube のネイティブ埋め込み保持で動画再生に対応 (#1257)",
+        "url": "https://github.com/ivRooom/Herta/pull/1258",
+        "occurred_at": "2026-12-24T17:09:46Z",
+        "tracking_status": "untracked",
+        "matched_source": null,
+        "matched_title": null,
+        "title_similarity": 0.19
+      },
+      {
+        "repository": "ivRooom/Herta",
+        "kind": "pull_request",
+        "source_id": "#1255",
+        "title": "feat(x-embed): Pixiv プロバイダを追加 (S5b)",
+        "url": "https://github.com/ivRooom/Herta/pull/1255",
+        "occurred_at": "2026-12-24T13:23:44Z",
+        "tracking_status": "untracked",
+        "matched_source": null,
+        "matched_title": null,
+        "title_similarity": 0.213
+      },
+      {
+        "repository": "ivRooom/Herta",
+        "kind": "pull_request",
+        "source_id": "#1256",
+        "title": "chore(api): ウェルカム Admin 連携のシークレットを compose に列挙する (#511)",
+        "url": "https://github.com/ivRooom/Herta/pull/1256",
+        "occurred_at": "2026-12-24T12:54:34Z",
+        "tracking_status": "untracked",
+        "matched_source": null,
+        "matched_title": null,
+        "title_similarity": 0.192
+      },
+      {
+        "repository": "ivRooom/Herta",
+        "kind": "pull_request",
+        "source_id": "#1251",
+        "title": "feat(api,bot): Admin 向け Onboarding 設定 API＋テスト送信 API を追加 (S4 #1250)",
+        "url": "https://github.com/ivRooom/Herta/pull/1251",
+        "occurred_at": "2026-12-24T10:57:53Z",
+        "tracking_status": "untracked",
+        "matched_source": null,
+        "matched_title": null,
+        "title_similarity": 0.25
+      },
+      {
+        "repository": "ivRooom/Herta",
+        "kind": "pull_request",
+        "source_id": "#1252",
+        "title": "chore(api): HERTA_EXTERNAL_GAME_SESSIONS_SECRET を compose に列挙する (G-A)",
+        "url": "https://github.com/ivRooom/Herta/pull/1252",
+        "occurred_at": "2026-12-24T07:43:20Z",
+        "tracking_status": "untracked",
+        "matched_source": null,
+        "matched_title": null,
+        "title_similarity": 0.243
       },
       {
         "repository": "ivRooom/Herta",
@@ -1261,78 +1333,6 @@
         "matched_source": null,
         "matched_title": null,
         "title_similarity": 0.12
-      },
-      {
-        "repository": "ivRooom/Herta",
-        "kind": "pull_request",
-        "source_id": "#1242",
-        "title": "feat(api): Admin向け moderation API を追加 (S4, ivrm-web #3274)",
-        "url": "https://github.com/ivRooom/Herta/pull/1242",
-        "occurred_at": "2026-12-24T01:28:22Z",
-        "tracking_status": "untracked",
-        "matched_source": null,
-        "matched_title": null,
-        "title_similarity": 0.254
-      },
-      {
-        "repository": "ivRooom/Herta",
-        "kind": "pull_request",
-        "source_id": "#1248",
-        "title": "feat(moderation): 違反点数（累積スコア＋閾値処置）を追加 (S3 #1237)",
-        "url": "https://github.com/ivRooom/Herta/pull/1248",
-        "occurred_at": "2026-12-24T00:59:01Z",
-        "tracking_status": "untracked",
-        "matched_source": null,
-        "matched_title": null,
-        "title_similarity": 0.105
-      },
-      {
-        "repository": "ivRooom/Herta",
-        "kind": "pull_request",
-        "source_id": "#1246",
-        "title": "feat(moderation): スパム画像の知覚ハッシュ検知＋既知ハッシュ登録簿 (S2 #1236)",
-        "url": "https://github.com/ivRooom/Herta/pull/1246",
-        "occurred_at": "2026-12-23T19:06:08Z",
-        "tracking_status": "untracked",
-        "matched_source": null,
-        "matched_title": null,
-        "title_similarity": 0.097
-      },
-      {
-        "repository": "mizzz-ivr/ivmz-home",
-        "kind": "pull_request",
-        "source_id": "#241",
-        "title": "feat(home): KVのアバターをXアイコンに差し替え",
-        "url": "https://github.com/mizzz-ivr/ivmz-home/pull/241",
-        "occurred_at": "2026-12-23T18:31:41Z",
-        "tracking_status": "untracked",
-        "matched_source": null,
-        "matched_title": null,
-        "title_similarity": 0.211
-      },
-      {
-        "repository": "ivRooom/Herta",
-        "kind": "pull_request",
-        "source_id": "#1239",
-        "title": "feat(moderation): Safe Browsingによる悪性URL検知を追加する (S1 #1235)",
-        "url": "https://github.com/ivRooom/Herta/pull/1239",
-        "occurred_at": "2026-12-23T17:58:05Z",
-        "tracking_status": "untracked",
-        "matched_source": null,
-        "matched_title": null,
-        "title_similarity": 0.24
-      },
-      {
-        "repository": "mizzz-ivr/ivmz-home",
-        "kind": "pull_request",
-        "source_id": "#240",
-        "title": "feat(home): ガラスの動きと作品への到着を仕上げる v4 (#238)",
-        "url": "https://github.com/mizzz-ivr/ivmz-home/pull/240",
-        "occurred_at": "2026-12-23T16:37:10Z",
-        "tracking_status": "untracked",
-        "matched_source": null,
-        "matched_title": null,
-        "title_similarity": 0.163
       }
     ],
     "untracked_candidates": [
@@ -1363,6 +1363,78 @@
       {
         "repository": "ivRooom/Herta",
         "kind": "pull_request",
+        "source_id": "#1260",
+        "title": "feat(x-embed): YouTube を既定で展開対象から外す (providers.youtube 既定 OFF) (#1259)",
+        "url": "https://github.com/ivRooom/Herta/pull/1260",
+        "occurred_at": "2026-12-25T01:17:35Z",
+        "tracking_status": "untracked",
+        "matched_source": null,
+        "matched_title": null,
+        "title_similarity": 0.253
+      },
+      {
+        "repository": "ivRooom/Herta",
+        "kind": "pull_request",
+        "source_id": "#1258",
+        "title": "feat(x-embed): YouTube のネイティブ埋め込み保持で動画再生に対応 (#1257)",
+        "url": "https://github.com/ivRooom/Herta/pull/1258",
+        "occurred_at": "2026-12-24T17:09:46Z",
+        "tracking_status": "untracked",
+        "matched_source": null,
+        "matched_title": null,
+        "title_similarity": 0.19
+      },
+      {
+        "repository": "ivRooom/Herta",
+        "kind": "pull_request",
+        "source_id": "#1255",
+        "title": "feat(x-embed): Pixiv プロバイダを追加 (S5b)",
+        "url": "https://github.com/ivRooom/Herta/pull/1255",
+        "occurred_at": "2026-12-24T13:23:44Z",
+        "tracking_status": "untracked",
+        "matched_source": null,
+        "matched_title": null,
+        "title_similarity": 0.213
+      },
+      {
+        "repository": "ivRooom/Herta",
+        "kind": "pull_request",
+        "source_id": "#1256",
+        "title": "chore(api): ウェルカム Admin 連携のシークレットを compose に列挙する (#511)",
+        "url": "https://github.com/ivRooom/Herta/pull/1256",
+        "occurred_at": "2026-12-24T12:54:34Z",
+        "tracking_status": "untracked",
+        "matched_source": null,
+        "matched_title": null,
+        "title_similarity": 0.192
+      },
+      {
+        "repository": "ivRooom/Herta",
+        "kind": "pull_request",
+        "source_id": "#1251",
+        "title": "feat(api,bot): Admin 向け Onboarding 設定 API＋テスト送信 API を追加 (S4 #1250)",
+        "url": "https://github.com/ivRooom/Herta/pull/1251",
+        "occurred_at": "2026-12-24T10:57:53Z",
+        "tracking_status": "untracked",
+        "matched_source": null,
+        "matched_title": null,
+        "title_similarity": 0.25
+      },
+      {
+        "repository": "ivRooom/Herta",
+        "kind": "pull_request",
+        "source_id": "#1252",
+        "title": "chore(api): HERTA_EXTERNAL_GAME_SESSIONS_SECRET を compose に列挙する (G-A)",
+        "url": "https://github.com/ivRooom/Herta/pull/1252",
+        "occurred_at": "2026-12-24T07:43:20Z",
+        "tracking_status": "untracked",
+        "matched_source": null,
+        "matched_title": null,
+        "title_similarity": 0.243
+      },
+      {
+        "repository": "ivRooom/Herta",
+        "kind": "pull_request",
         "source_id": "#1244",
         "title": "feat(bot): /valorant store をデイリーストア表示にし daily を廃止する (#1243)",
         "url": "https://github.com/ivRooom/Herta/pull/1244",
@@ -1407,82 +1479,10 @@
         "matched_source": null,
         "matched_title": null,
         "title_similarity": 0.12
-      },
-      {
-        "repository": "ivRooom/Herta",
-        "kind": "pull_request",
-        "source_id": "#1242",
-        "title": "feat(api): Admin向け moderation API を追加 (S4, ivrm-web #3274)",
-        "url": "https://github.com/ivRooom/Herta/pull/1242",
-        "occurred_at": "2026-12-24T01:28:22Z",
-        "tracking_status": "untracked",
-        "matched_source": null,
-        "matched_title": null,
-        "title_similarity": 0.254
-      },
-      {
-        "repository": "ivRooom/Herta",
-        "kind": "pull_request",
-        "source_id": "#1248",
-        "title": "feat(moderation): 違反点数（累積スコア＋閾値処置）を追加 (S3 #1237)",
-        "url": "https://github.com/ivRooom/Herta/pull/1248",
-        "occurred_at": "2026-12-24T00:59:01Z",
-        "tracking_status": "untracked",
-        "matched_source": null,
-        "matched_title": null,
-        "title_similarity": 0.105
-      },
-      {
-        "repository": "ivRooom/Herta",
-        "kind": "pull_request",
-        "source_id": "#1246",
-        "title": "feat(moderation): スパム画像の知覚ハッシュ検知＋既知ハッシュ登録簿 (S2 #1236)",
-        "url": "https://github.com/ivRooom/Herta/pull/1246",
-        "occurred_at": "2026-12-23T19:06:08Z",
-        "tracking_status": "untracked",
-        "matched_source": null,
-        "matched_title": null,
-        "title_similarity": 0.097
-      },
-      {
-        "repository": "mizzz-ivr/ivmz-home",
-        "kind": "pull_request",
-        "source_id": "#241",
-        "title": "feat(home): KVのアバターをXアイコンに差し替え",
-        "url": "https://github.com/mizzz-ivr/ivmz-home/pull/241",
-        "occurred_at": "2026-12-23T18:31:41Z",
-        "tracking_status": "untracked",
-        "matched_source": null,
-        "matched_title": null,
-        "title_similarity": 0.211
-      },
-      {
-        "repository": "ivRooom/Herta",
-        "kind": "pull_request",
-        "source_id": "#1239",
-        "title": "feat(moderation): Safe Browsingによる悪性URL検知を追加する (S1 #1235)",
-        "url": "https://github.com/ivRooom/Herta/pull/1239",
-        "occurred_at": "2026-12-23T17:58:05Z",
-        "tracking_status": "untracked",
-        "matched_source": null,
-        "matched_title": null,
-        "title_similarity": 0.24
-      },
-      {
-        "repository": "mizzz-ivr/ivmz-home",
-        "kind": "pull_request",
-        "source_id": "#240",
-        "title": "feat(home): ガラスの動きと作品への到着を仕上げる v4 (#238)",
-        "url": "https://github.com/mizzz-ivr/ivmz-home/pull/240",
-        "occurred_at": "2026-12-23T16:37:10Z",
-        "tracking_status": "untracked",
-        "matched_source": null,
-        "matched_title": null,
-        "title_similarity": 0.163
       }
     ],
-    "untracked_theme_count": 102,
-    "compression_ratio": 2.7,
+    "untracked_theme_count": 103,
+    "compression_ratio": 2.73,
     "theme_groups": [
       {
         "repository": "ivRooom/Herta",
@@ -1669,6 +1669,48 @@
       {
         "repository": "ivRooom/Herta",
         "grouping": "explicit_scope",
+        "scope": "x-embed",
+        "label": "x-embed",
+        "event_count": 10,
+        "latest_at": "2026-12-25T01:17:35Z",
+        "kinds": [
+          "pull_request"
+        ],
+        "representative": {
+          "kind": "pull_request",
+          "source_id": "#1260",
+          "title": "feat(x-embed): YouTube を既定で展開対象から外す (providers.youtube 既定 OFF) (#1259)",
+          "url": "https://github.com/ivRooom/Herta/pull/1260",
+          "occurred_at": "2026-12-25T01:17:35Z"
+        },
+        "evidence": [
+          {
+            "kind": "pull_request",
+            "source_id": "#1260",
+            "title": "feat(x-embed): YouTube を既定で展開対象から外す (providers.youtube 既定 OFF) (#1259)",
+            "url": "https://github.com/ivRooom/Herta/pull/1260",
+            "occurred_at": "2026-12-25T01:17:35Z"
+          },
+          {
+            "kind": "pull_request",
+            "source_id": "#1258",
+            "title": "feat(x-embed): YouTube のネイティブ埋め込み保持で動画再生に対応 (#1257)",
+            "url": "https://github.com/ivRooom/Herta/pull/1258",
+            "occurred_at": "2026-12-24T17:09:46Z"
+          },
+          {
+            "kind": "pull_request",
+            "source_id": "#1255",
+            "title": "feat(x-embed): Pixiv プロバイダを追加 (S5b)",
+            "url": "https://github.com/ivRooom/Herta/pull/1255",
+            "occurred_at": "2026-12-24T13:23:44Z"
+          }
+        ],
+        "identity": "x-embed"
+      },
+      {
+        "repository": "ivRooom/Herta",
+        "grouping": "explicit_scope",
         "scope": "worker",
         "label": "worker",
         "event_count": 9,
@@ -1753,48 +1795,6 @@
       {
         "repository": "ivRooom/Herta",
         "grouping": "explicit_scope",
-        "scope": "x-embed",
-        "label": "x-embed",
-        "event_count": 7,
-        "latest_at": "2026-12-23T12:14:40Z",
-        "kinds": [
-          "pull_request"
-        ],
-        "representative": {
-          "kind": "pull_request",
-          "source_id": "#1234",
-          "title": "feat(x-embed): S3 ポータル「あとで見る」保存ボタンを追加 (ivrm-web #3231)",
-          "url": "https://github.com/ivRooom/Herta/pull/1234",
-          "occurred_at": "2026-12-23T12:14:40Z"
-        },
-        "evidence": [
-          {
-            "kind": "pull_request",
-            "source_id": "#1234",
-            "title": "feat(x-embed): S3 ポータル「あとで見る」保存ボタンを追加 (ivrm-web #3231)",
-            "url": "https://github.com/ivRooom/Herta/pull/1234",
-            "occurred_at": "2026-12-23T12:14:40Z"
-          },
-          {
-            "kind": "pull_request",
-            "source_id": "#1220",
-            "title": "feat(x-embed): 後で通知（リマインド）を追加 (S7 #1205)",
-            "url": "https://github.com/ivRooom/Herta/pull/1220",
-            "occurred_at": "2026-12-21T14:07:47Z"
-          },
-          {
-            "kind": "pull_request",
-            "source_id": "#1212",
-            "title": "feat(x-embed): S5a Booth リンク展開対応 (#1207)",
-            "url": "https://github.com/ivRooom/Herta/pull/1212",
-            "occurred_at": "2026-12-21T13:25:52Z"
-          }
-        ],
-        "identity": "x-embed"
-      },
-      {
-        "repository": "ivRooom/Herta",
-        "grouping": "explicit_scope",
         "scope": "community",
         "label": "community",
         "event_count": 5,
@@ -1833,6 +1833,48 @@
           }
         ],
         "identity": "community"
+      },
+      {
+        "repository": "ivRooom/Herta",
+        "grouping": "explicit_scope",
+        "scope": "api",
+        "label": "api",
+        "event_count": 4,
+        "latest_at": "2026-12-24T12:54:34Z",
+        "kinds": [
+          "pull_request"
+        ],
+        "representative": {
+          "kind": "pull_request",
+          "source_id": "#1256",
+          "title": "chore(api): ウェルカム Admin 連携のシークレットを compose に列挙する (#511)",
+          "url": "https://github.com/ivRooom/Herta/pull/1256",
+          "occurred_at": "2026-12-24T12:54:34Z"
+        },
+        "evidence": [
+          {
+            "kind": "pull_request",
+            "source_id": "#1256",
+            "title": "chore(api): ウェルカム Admin 連携のシークレットを compose に列挙する (#511)",
+            "url": "https://github.com/ivRooom/Herta/pull/1256",
+            "occurred_at": "2026-12-24T12:54:34Z"
+          },
+          {
+            "kind": "pull_request",
+            "source_id": "#1252",
+            "title": "chore(api): HERTA_EXTERNAL_GAME_SESSIONS_SECRET を compose に列挙する (G-A)",
+            "url": "https://github.com/ivRooom/Herta/pull/1252",
+            "occurred_at": "2026-12-24T07:43:20Z"
+          },
+          {
+            "kind": "pull_request",
+            "source_id": "#1249",
+            "title": "feat(api): 外部ゲームセッション基盤 (S1 #1245)",
+            "url": "https://github.com/ivRooom/Herta/pull/1249",
+            "occurred_at": "2026-12-24T02:23:11Z"
+          }
+        ],
+        "identity": "api"
       },
       {
         "repository": "mizzz-ivr/ivmz-home",
@@ -1918,48 +1960,6 @@
           }
         ],
         "identity": "hoyolab"
-      },
-      {
-        "repository": "mizzz-ivr/ivmz-home",
-        "grouping": "explicit_scope",
-        "scope": "scene",
-        "label": "scene",
-        "event_count": 4,
-        "latest_at": "2026-12-16T12:59:52Z",
-        "kinds": [
-          "pull_request"
-        ],
-        "representative": {
-          "kind": "pull_request",
-          "source_id": "#236",
-          "title": "fix(scene): SPECIMEN LAYER 03/04 の札をカード下へ移し分解途中の欠けを解消する (#231)",
-          "url": "https://github.com/mizzz-ivr/ivmz-home/pull/236",
-          "occurred_at": "2026-12-16T12:59:52Z"
-        },
-        "evidence": [
-          {
-            "kind": "pull_request",
-            "source_id": "#236",
-            "title": "fix(scene): SPECIMEN LAYER 03/04 の札をカード下へ移し分解途中の欠けを解消する (#231)",
-            "url": "https://github.com/mizzz-ivr/ivmz-home/pull/236",
-            "occurred_at": "2026-12-16T12:59:52Z"
-          },
-          {
-            "kind": "pull_request",
-            "source_id": "#235",
-            "title": "fix(scene): 本番確認で見つかった表示問題を是正する (#227)",
-            "url": "https://github.com/mizzz-ivr/ivmz-home/pull/235",
-            "occurred_at": "2026-12-16T07:09:08Z"
-          },
-          {
-            "kind": "pull_request",
-            "source_id": "#226",
-            "title": "feat(scene): Process ピン留め＋Deploy ターミナル／実績トースト＋仕上げ (S4 #217)",
-            "url": "https://github.com/mizzz-ivr/ivmz-home/pull/226",
-            "occurred_at": "2026-12-15T15:31:04Z"
-          }
-        ],
-        "identity": "scene"
       }
     ]
   }
